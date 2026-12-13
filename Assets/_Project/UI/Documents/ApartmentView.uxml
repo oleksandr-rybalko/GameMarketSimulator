@@ -1,0 +1,290 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/Apartment.uss" />
+
+    <ui:VisualElement name="apartment-overlay-root" picking-mode="Ignore" class="fullscreen-root apartment-overlay-root hidden">
+
+        <!-- Centered Smartphone on Desk -->
+        <ui:VisualElement name="phone-bezel" picking-mode="Position" class="phone-bezel">
+
+            <!-- Speaker Notch -->
+            <ui:VisualElement class="phone-speaker-row">
+                <ui:VisualElement class="phone-speaker-notch" />
+            </ui:VisualElement>
+
+            <!-- Inner Smartphone Screen -->
+            <ui:VisualElement name="phone-screen" class="phone-screen">
+
+                <!-- Top Phone Status Bar -->
+                <ui:VisualElement name="phone-statusbar" class="phone-statusbar">
+                    <ui:Label name="phone-os-label" text="DomOS Mobile • 21:45" class="phone-os-label" />
+                    <ui:Label name="phone-day-label" text="Dzień 1 / 5" class="phone-day-label" />
+                </ui:VisualElement>
+
+                <!-- Personal Wallet & Jessica Relationship Summary -->
+                <ui:VisualElement name="phone-summary-bar" class="phone-summary-bar">
+                    <ui:VisualElement class="summary-tile summary-tile-personal">
+                        <ui:Label text="Konto osobiste" class="summary-caption" />
+                        <ui:Label name="phone-personal-cash-label" text="$1,200" class="summary-personal-amount" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="summary-tile summary-tile-affinity">
+                        <ui:VisualElement class="affinity-top-row">
+                            <ui:Label name="phone-affinity-caption-label" text="Relacja" class="summary-caption" />
+                            <ui:Label name="phone-affinity-value-label" text="60%" class="summary-affinity-value" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="affinity-bar-track">
+                            <ui:VisualElement name="phone-affinity-bar-fill" class="affinity-bar-fill" />
+                        </ui:VisualElement>
+                        <ui:Label name="phone-affinity-mood-label" text="Ciepła relacja" class="summary-affinity-mood" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- 4 Navigation Tabs: Czat | Czynsz | Sklep | Twoje pamiątki -->
+                <ui:VisualElement name="phone-tabs-bar" class="phone-tabs-bar">
+                    <ui:Button name="tab-chat-button" text="Czat" class="phone-tab-button phone-tab-button-left phone-tab-active" />
+                    <ui:Button name="tab-rent-button" text="Czynsz" class="phone-tab-button" />
+                    <ui:Button name="tab-shop-button" text="Sklep" class="phone-tab-button" />
+                    <ui:Button name="tab-souvenirs-button" text="Twoje pamiątki" class="phone-tab-button phone-tab-button-right" />
+                </ui:VisualElement>
+
+                <!-- Main Tab Viewport -->
+                <ui:VisualElement name="phone-body" class="phone-body">
+
+                    <!-- Tab 1: Czat z Jessicą -->
+                    <ui:VisualElement name="section-chat" class="tab-section">
+                        <ui:VisualElement class="tab-section-header">
+                            <ui:VisualElement class="chat-contact-left">
+                                <ui:VisualElement name="chat-avatar" class="chat-avatar" />
+                                <ui:VisualElement class="chat-contact-titles">
+                                    <ui:VisualElement name="chat-name-display-row" class="chat-name-display-row">
+                                        <ui:Label name="chat-header-title" text="Jessica" class="tab-section-title" />
+                                        <ui:Button name="chat-edit-name-button" text="✎" class="chat-edit-name-btn" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement name="chat-name-edit-row" class="chat-name-edit-row hidden">
+                                        <ui:TextField name="chat-name-input" max-length="24" class="chat-name-input" />
+                                        <ui:Button name="chat-save-name-button" text="✓" class="chat-name-action-btn chat-name-save-btn" />
+                                        <ui:Button name="chat-cancel-name-button" text="✕" class="chat-name-action-btn chat-name-cancel-btn" />
+                                    </ui:VisualElement>
+                                    <ui:Label name="chat-header-subtitle" text="Czeka na odpowiedź" class="tab-section-subtitle" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:Label name="chat-status-pill" text="Nowa wiadomość" class="chat-status-pill" />
+                        </ui:VisualElement>
+
+                        <ui:ScrollView name="chat-messages-scroll" class="chat-scroll">
+                            <ui:VisualElement name="chat-jessica-bubble" class="chat-bubble chat-bubble-jessica">
+                                <ui:Label name="chat-jessica-sender-label" text="Jessica" class="chat-bubble-sender chat-bubble-sender-jessica" />
+                                <ui:Label name="chat-jessica-message-label" text="..." class="chat-bubble-text" />
+
+                                <!-- Voice Message Card (Real AudioClip.length + Synchronized Equalizer) -->
+                                <ui:VisualElement name="chat-voice-card" class="chat-voice-card hidden">
+                                    <ui:VisualElement class="chat-voice-top-row">
+                                        <ui:Button name="chat-voice-play-button" text="▶ Głosówka" class="chat-voice-play-btn" />
+                                        <ui:VisualElement name="chat-voice-waveform" class="chat-voice-waveform">
+                                            <ui:VisualElement class="wave-bar wave-h2" />
+                                            <ui:VisualElement class="wave-bar wave-h4" />
+                                            <ui:VisualElement class="wave-bar wave-h5" />
+                                            <ui:VisualElement class="wave-bar wave-h3" />
+                                            <ui:VisualElement class="wave-bar wave-h6" />
+                                            <ui:VisualElement class="wave-bar wave-h4" />
+                                            <ui:VisualElement class="wave-bar wave-h2" />
+                                            <ui:VisualElement class="wave-bar wave-h5" />
+                                            <ui:VisualElement class="wave-bar wave-h6" />
+                                            <ui:VisualElement class="wave-bar wave-h3" />
+                                            <ui:VisualElement class="wave-bar wave-h4" />
+                                            <ui:VisualElement class="wave-bar wave-h2" />
+                                        </ui:VisualElement>
+                                        <ui:Label name="chat-voice-duration-label" text="0:05" class="chat-voice-duration" />
+                                    </ui:VisualElement>
+                                    <ui:Label name="chat-voice-transcript-label" text="Transkrypcja: ..." class="chat-voice-transcript" />
+                                </ui:VisualElement>
+
+                                <!-- Kitten Pianka Photo Attachment Card -->
+                                <ui:VisualElement name="chat-photo-card" class="chat-photo-card hidden">
+                                    <ui:Label text="Zdjęcie • Kotek Pianka" class="chat-photo-tag" />
+                                    <ui:VisualElement name="chat-photo-image" class="chat-photo-image" />
+                                    <ui:Label name="chat-photo-caption-label" text="Pianka przesyła mruczące wsparcie!" class="chat-photo-caption" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="chat-player-bubble" class="chat-bubble chat-bubble-player hidden">
+                                <ui:Label text="Ty" class="chat-bubble-sender" />
+                                <ui:Label name="chat-player-reply-label" text="..." class="chat-bubble-text" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="chat-followup-bubble" class="chat-bubble chat-bubble-jessica hidden">
+                                <ui:Label name="chat-followup-sender-label" text="Jessica" class="chat-bubble-sender chat-bubble-sender-jessica" />
+                                <ui:Label name="chat-followup-message-label" text="..." class="chat-bubble-text" />
+                                <ui:Label name="chat-delta-pill" text="Cieplejsza relacja" class="chat-delta-pill chat-delta-positive" />
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+
+                        <ui:VisualElement name="chat-choices-container" class="chat-choices-box">
+                            <ui:Label text="Wybierz odpowiedź:" class="chat-choices-prompt" />
+                            <ui:Button name="chat-choice-0-button" text="Odpowiedź 1" class="chat-choice-button" />
+                            <ui:Button name="chat-choice-1-button" text="Odpowiedź 2" class="chat-choice-button chat-choice-button-last" />
+                        </ui:VisualElement>
+
+                        <ui:Label name="chat-answered-note" text="Rozmowa na dziś zakończona." class="chat-answered-note hidden" />
+                    </ui:VisualElement>
+
+                    <!-- Tab 2: Czynsz i rachunki -->
+                    <ui:VisualElement name="section-rent" class="tab-section hidden">
+                        <ui:VisualElement class="tab-section-header">
+                            <ui:VisualElement class="chat-contact-titles">
+                                <ui:Label text="Czynsz i rachunki" class="tab-section-title" />
+                                <ui:Label text="Płatności z Konta osobistego" class="tab-section-subtitle" />
+                            </ui:VisualElement>
+                            <ui:Label name="rent-status-badge" text="BRAK OPŁAT" class="rent-status-badge rent-badge-paid" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="rent-card">
+                            <ui:VisualElement class="rent-line">
+                                <ui:Label text="Konto osobiste:" class="rent-key" />
+                                <ui:Label name="rent-personal-cash-label" text="$1,200" class="rent-val" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement class="rent-line">
+                                <ui:Label text="Wynagrodzenie za zmianę:" class="rent-key" />
+                                <ui:Label name="rent-salary-label" text="+$800" class="rent-val rent-val-positive" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement class="rent-line">
+                                <ui:Label text="Czynsz w tym okresie:" class="rent-key" />
+                                <ui:Label name="rent-current-due-label" text="$0" class="rent-val" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="rent-arrears-row" class="rent-line hidden">
+                                <ui:Label text="Zaległości:" class="rent-key" />
+                                <ui:Label name="rent-arrears-label" text="$0" class="rent-val rent-val-danger" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="rent-paid-row" class="rent-line hidden">
+                                <ui:Label text="Opłacono dzisiaj:" class="rent-key" />
+                                <ui:Label name="rent-paid-today-label" text="$600" class="rent-val rent-val-positive" />
+                            </ui:VisualElement>
+
+                            <ui:VisualElement class="rent-total-row">
+                                <ui:Label text="Razem do zapłaty:" class="rent-total-key" />
+                                <ui:Label name="rent-total-owed-label" text="$0" class="rent-total-val" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="rent-info-box">
+                            <ui:Label name="rent-info-label" text="Brak wymagalnego czynszu." class="rent-info-text" />
+                        </ui:VisualElement>
+
+                        <ui:Button name="pay-rent-button" text="Brak rachunków do opłacenia" class="pay-rent-button" />
+                        <ui:Label name="rent-insufficient-warning" text="Za mało środków na koncie osobistym!" class="rent-warning-note hidden" />
+                    </ui:VisualElement>
+
+                    <!-- Tab 3: Sklep -->
+                    <ui:VisualElement name="section-shop" class="tab-section hidden">
+                        <ui:VisualElement class="tab-section-header">
+                            <ui:VisualElement class="chat-contact-titles">
+                                <ui:Label text="Sklep z dodatkami na biurko" class="tab-section-title" />
+                                <ui:Label text="Zakupy z Konta osobistego" class="tab-section-subtitle" />
+                            </ui:VisualElement>
+                            <ui:Label name="shop-owned-badge" text="Kupione: 0 / 3" class="rent-status-badge rent-badge-paid" />
+                        </ui:VisualElement>
+
+                        <ui:Label text="Kupione przedmioty staną rano na Twoim biurku w biurze." class="shop-hint-banner" />
+
+                        <ui:ScrollView name="shop-items-scroll" class="shop-scroll" />
+                    </ui:VisualElement>
+
+                    <!-- Tab 4: Twoje pamiątki -->
+                    <ui:VisualElement name="section-souvenirs" class="tab-section hidden">
+                        <ui:VisualElement class="tab-section-header">
+                            <ui:VisualElement class="chat-contact-titles">
+                                <ui:Label text="Twoje pamiątki" class="tab-section-title" />
+                                <ui:Label text="Kolekcja biurka i pamiątki od Jessiki" class="tab-section-subtitle" />
+                            </ui:VisualElement>
+                            <ui:Label name="souvenirs-owned-badge" text="Kolekcja: 0 / 5" class="rent-status-badge rent-badge-paid" />
+                        </ui:VisualElement>
+
+                        <ui:ScrollView name="souvenirs-items-scroll" class="shop-scroll" />
+                    </ui:VisualElement>
+
+                    <!-- Day 1 Evening Sequential Onboarding Card (Preserved for Step 9B) -->
+                    <ui:VisualElement name="phone-tutorial-card" picking-mode="Position" class="phone-tutorial-card hidden">
+                        <ui:VisualElement class="phone-tutorial-top-row">
+                            <ui:Label name="phone-tutorial-step-badge" text="WSKAZÓWKA 1/3" class="phone-tutorial-step-badge" />
+                            <ui:Button name="phone-tutorial-skip-button" text="Pomiń" class="phone-tutorial-skip-btn" />
+                        </ui:VisualElement>
+                        <ui:Label name="phone-tutorial-title-label" text="Czat z Jessicą" class="phone-tutorial-title" />
+                        <ui:Label name="phone-tutorial-body-label" text="..." class="phone-tutorial-body" />
+                        <ui:VisualElement class="phone-tutorial-footer-row">
+                            <ui:Button name="phone-tutorial-next-button" text="Dalej" class="phone-tutorial-next-btn" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                </ui:VisualElement>
+
+                <!-- Clean Evening Footer: Muted Hint Before Reply -> Single Wide Amber "Zaplanuj wieczór →" Button After Reply -->
+                <ui:VisualElement name="phone-footer" class="phone-footer">
+                    <ui:Label name="phone-feedback-label" text="" class="phone-feedback-label hidden" />
+                    <ui:Label name="evening-locked-hint-label" text="Najpierw dokończ rozmowę z Jessicą..." class="evening-locked-hint-label" />
+                    <ui:Button name="open-evening-planner-button" text="Zaplanuj wieczór →" class="open-evening-planner-button hidden" />
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Evening Planner Modal: 3 Wide Vertical Cards (Immediate Selection -> Ends Evening) -->
+        <ui:VisualElement name="evening-planner-overlay" picking-mode="Position" class="evening-planner-overlay hidden">
+            <ui:VisualElement name="evening-planner-modal" picking-mode="Position" class="evening-planner-modal">
+                <ui:VisualElement class="evening-planner-header">
+                    <ui:Label text="ZAPLANUJ WIECZÓR" class="evening-planner-title" />
+                    <ui:Button name="evening-planner-close-button" text="✕ Wróć" class="evening-planner-close-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="evening-planner-cards-col">
+
+                    <!-- Card 1: Wyskocz na kawę z Jessicą (-$150) -->
+                    <ui:Button name="planner-card-coffee" class="planner-card planner-card-amber">
+                        <ui:Label name="planner-coffee-title" text="Wyskocz na kawę z Jessicą (-$150)" class="planner-card-title" />
+                        <ui:Label name="planner-coffee-subtitle" text="+Relacja, szansa na wyjątkową pamiątkę" class="planner-card-effect" />
+                    </ui:Button>
+
+                    <!-- Card 2: Zarwij noc nad raportami ($0) -->
+                    <ui:Button name="planner-card-overwork" class="planner-card">
+                        <ui:Label name="planner-overwork-title" text="Zarwij noc nad raportami ($0)" class="planner-card-title" />
+                        <ui:Label name="planner-overwork-subtitle" text="+18% sprzedaży jutro, -Relacja" class="planner-card-effect" />
+                    </ui:Button>
+
+                    <!-- Card 3: Odpocznij w domu ($0) -->
+                    <ui:Button name="planner-card-rest" class="planner-card planner-card-last">
+                        <ui:Label name="planner-rest-title" text="Odpocznij w domu ($0)" class="planner-card-title" />
+                        <ui:Label name="planner-rest-subtitle" text="Spokojny sen, brak zmęczenia" class="planner-card-effect" />
+                    </ui:Button>
+
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Fullscreen Before-Sleep Scene Illustration (Coffee / Night Work / Home Rest) -->
+        <ui:VisualElement name="evening-scene-overlay" picking-mode="Position" class="evening-scene-overlay hidden">
+            <ui:Image name="evening-scene-bg-image" picking-mode="Ignore" class="evening-scene-bg-image" />
+            <ui:VisualElement picking-mode="Ignore" class="evening-scene-vignette" />
+
+            <ui:VisualElement name="evening-scene-card" picking-mode="Position" class="evening-scene-card">
+                <ui:VisualElement class="evening-scene-card-header">
+                    <ui:Label name="evening-scene-header-label" text="WIECZÓR • Odpoczynek w domu" class="evening-scene-header-label" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="evening-scene-card-body">
+                    <ui:Label name="evening-scene-caption-label" text="Spokojny wieczór bez wykresów i pośpiechu." class="evening-scene-caption-label" />
+
+                    <ui:VisualElement name="evening-scene-souvenir-box" class="evening-scene-souvenir-box hidden">
+                        <ui:Label name="evening-scene-souvenir-label" text="Nowa pamiątka na biurko!" class="evening-scene-souvenir-label" />
+                    </ui:VisualElement>
+
+                    <ui:Button name="evening-scene-finish-button" text="Zakończ dzień →" class="evening-scene-finish-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

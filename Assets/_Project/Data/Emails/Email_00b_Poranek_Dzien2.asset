@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_00b_Poranek_Dzien2
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_morning_day2
+  category: 3
+  milestoneIndex: 1
+  senderName: "Marek Kowalski \u2014 Tw\xF3j Analityk"
+  subject: "Poranny raport Dnia 2: Wej\u015Bcie gier Co-op na gie\u0142d\u0119 i
+    ruchy rywali"
+  bodyText: "Dzie\u0144 dobry Szefie! Pierwsza zmiana za nami, a na rynku robi si\u0119
+    gor\u0105co \u2014 gracze szukaj\u0105 dzi\u015B wsp\xF3lnej zabawy sieciowej.\n\nRekomendacja
+    operacyjna na Dzie\u0144 2:\n\u2022 Na gie\u0142d\u0119 trafi\u0142y dwie mocne
+    gry wieloosobowe: \u201EGildia Alchemik\xF3w Online\u201D ($4,400) oraz \u201EStacja
+    Orbita: Co-op\u201D ($5,200). Po zakupie gry Multiplayer od razu ustaw suwak
+    Bud\u017Cetu serwer\xF3w!\n\u2022 Je\u015Bli na Rynku widnieje oferta z ostrze\u017Ceniem
+    \u201EOstatni dzie\u0144! Konkurencja\u201D, to ostatnia szansa na jej zakup
+    przed przej\u0119ciem przez korporacj\u0119.\n\n\u2014 Marek Kowalski, Dzia\u0142
+    Analiz"
+  relatedOfferId: 

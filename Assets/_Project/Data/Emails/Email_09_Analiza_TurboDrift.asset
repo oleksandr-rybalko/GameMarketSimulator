@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_09_Analiza_TurboDrift
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_turbo_drift
+  category: 1
+  milestoneIndex: -1
+  senderName: "Marek Kowalski \u2014 Analityk Rynku"
+  subject: "Analiza gry: \u201ETurbo Drift 1999\u201D"
+  bodyText: "Dynamiczne wy\u015Bcigi arcade w sam raz na gor\u0105cy okres zakupowy!
+    \u201ETurbo Drift 1999\u201D (Kaseta Studio) szybko \u0142apie rozg\u0142os:\n\nRekomendacje
+    dla tytu\u0142u:\n\u2022 Segment cenowy: \u015Brednia p\xF3\u0142ka \u2014 przyst\u0119pna
+    wycena nap\u0119dza impulsywne zakupy.\n\u2022 Serwery: Singleplayer \u2014 brak
+    koszt\xF3w serwerowych.\n\u2022 Wskaz\xF3wka: Warto wesprze\u0107 premier\u0119
+    \u201EKampani\u0105 marketingow\u0105\u201D, aby szybko odzyska\u0107 koszt licencji."
+  relatedOfferId: offer_turbo_drift

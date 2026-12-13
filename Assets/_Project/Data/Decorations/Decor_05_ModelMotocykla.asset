@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b8248f22d6c3ca47836f066a4702053, type: 3}
+  m_Name: Decor_05_ModelMotocykla
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DecorationItemSO
+  id: decor_motorcycle
+  displayName: Model motocykla
+  description: "Metalowa miniatura czerwonego cafe-racera Jessiki na podstawce \u2014
+    pami\u0105tka nocnych przeja\u017Cd\u017Cek po mie\u015Bcie."
+  price: 0
+  slotIndex: 4
+  sprite: {fileID: 21300000, guid: ef165b621186e8146837792905e5a421, type: 3}
+  isJessicaSouvenir: 1
+  lockedHintText: "Ukryta pami\u0105tka zwi\u0105zana z najwi\u0119ksz\u0105 pasj\u0105
+    Jessiki po godzinach. Odblokujesz j\u0105 dbaj\u0105c o blisk\u0105 wi\u0119\u017A
+    i wsp\xF3lne wyj\u015Bcia wieczorem."

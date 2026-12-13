@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_03_Przepracowanie
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_03
+  milestoneIndex: 2
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "Hej... widzia\u0142am, \u017Ce o trzeciej nad ranem zn\xF3w \u015Bwieci\u0142
+    Ci si\u0119 monitor. Pianka zwin\u0119\u0142a si\u0119 w k\u0142\u0119bek na
+    Twojej bluzie i pilnuje, \u017Ceby\u015B wreszcie odpocz\u0105\u0142 :) Wiem,
+    \u017Ce rynek gier bywa kapry\u015Bny, ale zaczynam t\u0119skni\u0107 za moim
+    ch\u0142opakiem sprzed ery wielkiego biznesu. Od\u0142o\u017Cysz dzi\u015B prac\u0119
+    chocia\u017C na wiecz\xF3r?"
+  choices:
+  - replyText: "Masz ca\u0142kowit\u0105 racj\u0119, troch\u0119 mnie ponios\u0142o
+      z prac\u0105. Wyciszam powiadomienia \u2014 dzisiejszy wiecz\xF3r nale\u017Cy
+      tylko do Was dw\xF3ch."
+    followUpText: "No wreszcie m\xF3wisz jak cz\u0142owiek, a nie jak raport gie\u0142dowy!
+      W\u0142\u0105czamy film, robi\u0119 gor\u0105ce kakao, a Pianka zajmuje \u015Brodek
+      kanapy <3"
+    relationshipDelta: 10
+    ethicsDelta: 3
+  - replyText: "Jessica, samo si\u0119 nie zarobi. Jak teraz odpuszcz\u0119 przy
+      spadku popytu, to ca\u0142a firma p\xF3jdzie na dno."
+    followUpText: "Rozumiem presj\u0119, naprawd\u0119... Tylko uwa\u017Caj, \u017Ceby\u015B
+      w pogoni za tym sukcesem nie przegapi\u0142 normalnego \u017Cycia tu\u017C
+      obok."
+    relationshipDelta: -8
+    ethicsDelta: -3

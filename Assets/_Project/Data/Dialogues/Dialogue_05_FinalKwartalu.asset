@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_05_FinalKwartalu
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_05
+  milestoneIndex: 4
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "To ju\u017C ostatni wiecz\xF3r Twojego pierwszego kwarta\u0142u jako
+    wydawcy! Siedz\u0119 u siebie z kubkiem herbaty, Pianka goni papierow\u0105 kulk\u0119
+    z mojego brudnopisu powie\u015Bci, a ja czekam z biciem serca \u2014 uda\u0142o
+    si\u0119 dopi\u0105\u0107 cele firmy bez zatracenia siebie?"
+  hasVoiceMessage: 0
+  voiceDurationLabel: 
+  voiceTranscript: 
+  voiceMessageClip: {fileID: 0}
+  attachmentPhoto: {fileID: 0}
+  attachmentCaption: 
+  coldMessageOverride: "Dobieg\u0142 ko\u0144ca Tw\xF3j wielki kwarta\u0142. Szkoda
+    tylko, \u017Ce po drodze prawie zupe\u0142nie o mnie zapomnia\u0142e\u015B."
+  choices:
+  - replyText: "Dzi\u0119kuj\u0119, \u017Ce by\u0142a\u015B ze mn\u0105 przez te
+      wszystkie dni! Jutro po podsumowaniu przyje\u017Cd\u017Cam prosto pod Twoj\u0105
+      kawiarni\u0119 \u015Bwi\u0119towa\u0107 razem!"
+    followUpText: "Ju\u017C nie mog\u0119 si\u0119 doczeka\u0107! Pianka ma dla Ciebie
+      przygotowan\u0105 swoj\u0105 ulubion\u0105 zabawk\u0119, a ja \u2014 gor\u0105ce
+      cynamonki prosto z pieca <3"
+    relationshipDelta: 5
+    ethicsDelta: 3
+  - replyText: "Zobaczymy po ko\u0144cowym audycie. Na razie analizuj\u0119 jeszcze
+      tabelki przed zamkni\u0119ciem rozdzia\u0142u."
+    followUpText: "Nawet w ostatni wiecz\xF3r nie odpuszczasz... Trzymaj si\u0119,
+      Panie Wydawco."
+    relationshipDelta: -5
+    ethicsDelta: -1

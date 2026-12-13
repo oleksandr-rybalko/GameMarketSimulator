@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/Transition.uss" />
+
+    <ui:VisualElement name="transition-backdrop" picking-mode="Position" class="fullscreen-root transition-backdrop hidden">
+
+        <!-- Fullscreen Illustration Background -->
+        <ui:Image name="transition-bg-image" picking-mode="Ignore" class="transition-bg-image" />
+        <ui:VisualElement picking-mode="Ignore" class="transition-vignette-scrim" />
+
+        <!-- Right-Aligned Hybrid C Card -->
+        <ui:VisualElement name="transition-card" picking-mode="Position" class="transition-card">
+
+            <!-- Dark Graphite Header Strip -->
+            <ui:VisualElement class="transition-card-header">
+                <ui:Label name="transition-header-label" text="DZIEŃ 1 / 5 • Poranek w biurze" class="transition-header-label" />
+            </ui:VisualElement>
+
+            <!-- Warm Paper Card Body -->
+            <ui:VisualElement class="transition-card-body">
+                <ui:Label name="transition-body-label" text="Czas na pracę! Marek czeka na poranne raporty i nowe umowy." class="transition-body-label" />
+
+                <!-- Balance Box -->
+                <ui:VisualElement class="transition-balance-box">
+                    <ui:Label name="transition-balance-label" text="Budżet firmy: $10,000" class="transition-balance-label" />
+                </ui:VisualElement>
+
+                <!-- Day 4 Morning Seasonal Sale Amber Banner -->
+                <ui:VisualElement name="transition-sale-alert-box" class="transition-sale-alert-box hidden">
+                    <ui:Label name="transition-sale-alert-label" text="SEZONOWA WYPRZEDAŻ! Dziś ruch w sklepach jest znacznie wyższy — sprawdź ceny i serwery." class="transition-sale-alert-label" />
+                </ui:VisualElement>
+
+                <!-- Evening Rent Warning Banner (Strictly Day 2 / Day 4 Evening Only) -->
+                <ui:VisualElement name="transition-rent-alert-box" class="transition-rent-alert-box hidden">
+                    <ui:Label name="transition-rent-alert-label" text="Dzisiaj musisz zapłacić czynsz w kwocie $600." class="transition-rent-alert-label" />
+                </ui:VisualElement>
+
+                <!-- Tactile Amber Action Button -->
+                <ui:Button name="transition-action-button" text="Rozpocznij zmianę" class="transition-action-button" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

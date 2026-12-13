@@ -1,0 +1,33 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ThemeDarkOffice.uss" />
+
+    <ui:VisualElement name="offer-card-root" class="offer-card">
+        <!-- Dark Graphite Title Box -->
+        <ui:VisualElement class="offer-title-box">
+            <ui:Label name="offer-title" text="Tytuł gry" class="offer-title-label" />
+            <ui:Label name="offer-developer" text="Studio • Gatunek" class="offer-subtitle-label" />
+        </ui:VisualElement>
+
+        <!-- Cover Art Frame (Aspect-Preserved) + Mode & Expiry Badges -->
+        <ui:VisualElement name="offer-cover-frame" class="offer-cover-frame">
+            <ui:Image name="offer-cover-image" class="offer-cover-image" />
+            <ui:Label name="offer-mode-badge" text="Singleplayer" class="offer-mode-badge mode-badge-single" />
+            <ui:Label name="offer-expiry-badge" text="OSTATNI DZIEŃ!" class="offer-expiry-badge hidden" />
+        </ui:VisualElement>
+
+        <!-- Compact Paper Metrics -->
+        <ui:VisualElement class="offer-stats-row">
+            <ui:Label name="offer-genre" text="Symulator / Cozy" class="offer-stat-chip" />
+            <ui:Label name="offer-demand" text="Popyt: 340" class="offer-stat-chip" />
+            <ui:Label name="offer-quality" text="Jakość: 74%" class="offer-stat-chip" />
+        </ui:VisualElement>
+
+        <!-- Price & Tactile Amber Buy Button -->
+        <ui:VisualElement class="offer-footer-col">
+            <ui:Label name="offer-cost" text="$2,200" class="offer-cost-label" />
+            <ui:Label name="offer-funds-warning" text="Za mało środków w budżecie firmy" class="offer-funds-warning hidden" />
+            <ui:Button name="buy-license-button" text="KUP LICENCJĘ" class="buy-license-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

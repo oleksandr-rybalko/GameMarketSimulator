@@ -1,0 +1,132 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ThemeDarkOffice.uss" />
+
+    <ui:VisualElement name="office-overlay-root" picking-mode="Ignore" class="fullscreen-root office-overlay-root">
+        <ui:VisualElement name="office-monitor-assembly" picking-mode="Ignore" class="office-monitor-assembly">
+
+            <!-- Physical Monitor Outer Bezel -->
+            <ui:VisualElement name="office-monitor-bezel" picking-mode="Position" class="office-monitor-bezel">
+                <ui:VisualElement name="office-monitor-frame" picking-mode="Position" class="office-monitor-frame">
+
+                    <!-- Top Firm Bar (Strictly Firm Metrics Only — NO Personal Cash!) -->
+                    <ui:VisualElement name="office-topbar" class="office-topbar">
+                        <ui:VisualElement name="topbar-left" class="topbar-left">
+                            <ui:Label name="milestone-day-label" text="Dzień 1 / 5" class="milestone-day-label" />
+                            <ui:Label name="milestone-sale-badge" text="WYPRZEDAŻ" class="milestone-sale-badge hidden" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement name="topbar-stats" class="topbar-stats">
+                            <ui:Label name="company-cash-label" text="Budżet firmy: $10,000" class="stat-pill stat-pill-company" />
+                            <ui:Label name="reputation-label" text="Reputacja: 50%" class="stat-pill stat-pill-reputation" />
+                        </ui:VisualElement>
+
+                        <ui:Button name="end-shift-button" text="ZAKOŃCZ ZMIANĘ" class="end-shift-button" />
+                    </ui:VisualElement>
+
+                    <!-- 3 Tactile Hybrid C Tabs: Rynek licencji | Moje gry (X) | Poczta (X) -->
+                    <ui:VisualElement name="office-navbar" class="office-navbar">
+                        <ui:Button name="office-tab-market-button" text="RYNEK LICENCJI" class="office-nav-tab office-nav-tab-active" />
+                        <ui:Button name="office-tab-portfolio-button" text="MOJE GRY (0)" class="office-nav-tab" />
+                        <ui:VisualElement class="office-inbox-tab-wrap">
+                            <ui:Button name="office-tab-inbox-button" text="POCZTA (1)" class="office-nav-tab office-nav-tab-last" />
+                            <ui:Label name="inbox-unread-badge" text="1" class="inbox-unread-badge hidden" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Tab 1 Workspace: Rynek licencji -->
+                    <ui:VisualElement name="office-market-workspace" class="office-workspace">
+                        <ui:VisualElement name="offers-empty-state" class="empty-state-box hidden">
+                            <ui:Label text="Brak dostępnych ofert na rynku w tej zmianie." class="empty-state-label" />
+                        </ui:VisualElement>
+
+                        <ui:ScrollView name="offers-scroll" class="office-scroll">
+                            <ui:VisualElement name="offers-grid" class="offers-grid" />
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+
+                    <!-- Tab 2 Workspace: Moje gry (Portfolio) -->
+                    <ui:VisualElement name="office-portfolio-workspace" class="office-workspace hidden">
+                        <ui:VisualElement name="portfolio-empty-state" class="empty-state-box">
+                            <ui:Label text="Brak zakupionych gier. Przejdź do zakładki „Rynek licencji”, aby podpisać pierwszy kontrakt." class="empty-state-label" />
+                        </ui:VisualElement>
+
+                        <ui:ScrollView name="portfolio-scroll" class="office-scroll hidden" />
+                    </ui:VisualElement>
+
+                    <!-- Tab 3 Workspace: Poczta -->
+                    <ui:VisualElement name="office-inbox-workspace" class="office-workspace office-inbox-layout hidden">
+
+                        <!-- Left Column: Lista wiadomości -->
+                        <ui:VisualElement name="inbox-list-section" class="inbox-list-section">
+                            <ui:VisualElement class="inbox-list-header-box">
+                                <ui:Label text="Poczta służbowa" class="inbox-list-header-title" />
+                            </ui:VisualElement>
+
+                            <ui:ScrollView name="inbox-list-scroll" class="inbox-list-scroll" />
+                        </ui:VisualElement>
+
+                        <!-- Right Column: Treść wiadomości (Hybrid C Paper Card) -->
+                        <ui:VisualElement name="inbox-reader-section" class="inbox-reader-section">
+                            <ui:VisualElement class="inbox-reader-header">
+                                <ui:VisualElement name="inbox-reader-avatar" class="inbox-reader-avatar" />
+                                <ui:VisualElement class="inbox-reader-header-meta">
+                                    <ui:VisualElement class="inbox-reader-top-row">
+                                        <ui:Label name="inbox-reader-category" text="ANALIZA WYDAWNICZA" class="inbox-cat-pill inbox-cat-analysis" />
+                                        <ui:Label name="inbox-reader-date" text="Dzień 1" class="inbox-reader-date" />
+                                    </ui:VisualElement>
+                                    <ui:Label name="inbox-reader-subject" text="Wybierz wiadomość" class="inbox-reader-subject" />
+                                    <ui:Label name="inbox-reader-sender" text="Od: Marek Kowalski — Analityk Rynku" class="inbox-reader-sender" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:ScrollView name="inbox-reader-scroll" class="inbox-reader-scroll">
+                                <ui:VisualElement name="inbox-reader-content" class="inbox-reader-content" />
+                                <ui:Label name="inbox-reader-body" text="" class="inbox-reader-body hidden" />
+                            </ui:ScrollView>
+                        </ui:VisualElement>
+
+                    </ui:VisualElement>
+
+                    <!-- Day 1 Morning Operational Briefing (Preserved for Step 9B, styled in Hybrid C) -->
+                    <ui:VisualElement name="office-briefing-card" picking-mode="Position" class="office-briefing-card hidden">
+                        <ui:VisualElement class="office-briefing-top-strip">
+                            <ui:VisualElement class="office-briefing-live-group">
+                                <ui:VisualElement class="office-briefing-rec-dot" />
+                                <ui:Label name="office-briefing-tag-label" text="ODPRAWA PORANNA" class="office-briefing-tag-label" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="office-briefing-speaker-row">
+                            <ui:VisualElement name="office-briefing-avatar" class="office-briefing-avatar" />
+                            <ui:VisualElement class="office-briefing-speaker-meta">
+                                <ui:Label name="office-briefing-sender-label" text="Marek — Twój analityk" class="office-briefing-sender-label" />
+                                <ui:Label name="office-briefing-title-label" text="Start wydawnictwa" class="office-briefing-title-label" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:Label name="office-briefing-body-label" text="..." class="office-briefing-body-label" />
+
+                        <ui:VisualElement class="office-briefing-footer">
+                            <ui:Button name="office-briefing-confirm-button" text="Rozumiem, zaczynamy!" class="office-briefing-confirm-button" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <!-- Subtle Status Strip -->
+                    <ui:VisualElement name="office-statusbar" class="office-statusbar">
+                        <ui:Label name="status-message-label" text="Gotowy do pracy." class="statusbar-right-label" />
+                    </ui:VisualElement>
+
+                </ui:VisualElement>
+
+                <!-- Power LED on Bottom-Right of Monitor Bezel -->
+                <ui:VisualElement picking-mode="Ignore" class="monitor-power-led" />
+            </ui:VisualElement>
+
+            <!-- Monitor Stand Neck & Desk Base -->
+            <ui:VisualElement picking-mode="Ignore" class="monitor-stand-neck" />
+            <ui:VisualElement picking-mode="Ignore" class="monitor-stand-base" />
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

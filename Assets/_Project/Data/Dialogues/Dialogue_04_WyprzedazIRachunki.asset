@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_04_WyprzedazIRachunki
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_04
+  milestoneIndex: 3
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "W kawiarni dzi\u015B istne szale\u0144stwo przez zimowe promocje,
+    ledwo czuj\u0119 nogi! U Ciebie na wyprzeda\u017Cy serwery pewnie te\u017C paruj\u0105
+    jak m\xF3j ekspres? ;) Przy okazji przypominajka od Twojej ulubionej ksi\u0119gowej:
+    wskoczy\u0142 kolejny czynsz ($600), a Pianka w\u0142a\u015Bnie podar\u0142a
+    kopert\u0119 ze sp\xF3\u0142dzielni, bo uzna\u0142a j\u0105 za mysz..."
+  choices:
+  - replyText: "Haha, daj Piance chrupka za walk\u0119 z biurokracj\u0105! Zaraz
+      op\u0142ac\u0119 czynsz w telefonie, a Tobie nale\u017Cy si\u0119 masa\u017C
+      st\xF3p po zmianie."
+    followUpText: "Robi\u0119 screena jako dow\xF3d obietnicy! Jeste\u015B kochany,
+      ogarniaj t\u0119 wyprzeda\u017C na spokojnie i wracaj do nas <3"
+    relationshipDelta: 9
+    ethicsDelta: 2
+  - replyText: "Nie teraz, mam szczyt sezonu wyprzeda\u017Cowego! Pogadamy jak zamkn\u0119
+      rozdzia\u0142 i dobij\u0119 do celu finansowego."
+    followUpText: "Jasne, 'pogadamy p\xF3\u017Aniej' \u2014 Twoje nowe firmowe has\u0142o.
+      Op\u0142a\u0107 chocia\u017C ten czynsz przed snem, Panie Wielki Wydawco."
+    relationshipDelta: -7
+    ethicsDelta: -2

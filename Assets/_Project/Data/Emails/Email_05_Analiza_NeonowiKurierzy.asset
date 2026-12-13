@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_05_Analiza_NeonowiKurierzy
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_neonowi_kurierzy
+  category: 1
+  milestoneIndex: -1
+  senderName: "Marek Kowalski \u2014 Analityk Rynku"
+  subject: "Analiza gry: \u201ENeonowi Kurierzy Arena\u201D"
+  bodyText: "Flagowy hit sieciowy w naszym katalogu! \u201ENeonowi Kurierzy Arena\u201D
+    przyci\u0105gaj\u0105 t\u0142umy graczy jednocze\u015Bnie:\n\nRekomendacje dla
+    tytu\u0142u:\n\u2022 Segment cenowy: tytu\u0142 premium \u2014 wysoka jako\u015B\u0107
+    pozwala na solidn\u0105 wycen\u0119, o ile serwery dzia\u0142aj\u0105 stabilnie.\n\u2022
+    Serwery: Multiplayer (wysokie obci\u0105\u017Cenie!) \u2014 zabezpiecz du\u017Cy
+    bud\u017Cet chmury i rozwa\u017C \u201EPatch i optymalizacja\u201D.\n\u2022 Wskaz\xF3wka:
+    Nie zostawiaj gry bez bud\u017Cetu serwer\xF3w \u2014 awaria w szczycie sezonu
+    mocno uderzy w oceny."
+  relatedOfferId: offer_neonowi_kurierzy

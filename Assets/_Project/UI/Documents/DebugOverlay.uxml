@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/DebugOverlay.uss" />
+    <ui:VisualElement name="debug-root" picking-mode="Ignore" class="debug-root">
+
+        <!-- Compact corner button shown when panel is collapsed (default for clean presentation) -->
+        <ui:Button name="debug-open-button" text="DEBUG [F1]" picking-mode="Position" class="debug-launcher-button" />
+
+        <!-- Expandable testing panel -->
+        <ui:VisualElement name="debug-panel" picking-mode="Position" class="debug-panel hidden">
+            <ui:VisualElement class="debug-header-row">
+                <ui:VisualElement class="debug-header-left">
+                    <ui:Label name="debug-title" text="DEBUG [F1]" class="debug-title" />
+                    <ui:Label name="debug-phase-label" text="Faza: Biuro • D1/5" class="debug-phase-label" />
+                </ui:VisualElement>
+                <ui:Button name="debug-collapse-button" text="Ukryj" class="debug-collapse-button" />
+            </ui:VisualElement>
+
+            <ui:Button name="debug-toggle-room-button" text="Przełącz: Biuro / Mieszkanie" class="debug-button" />
+            <ui:Button name="debug-next-day-button" text="Zakończ wieczór / Następny dzień" class="debug-secondary-button debug-gap-bottom" />
+
+            <ui:VisualElement name="debug-testing-group" class="debug-testing-group">
+                <ui:Label text="Szybkie testy Rozdziału 1:" class="debug-section-caption" />
+
+                <ui:VisualElement class="debug-split-row">
+                    <ui:Button name="debug-add-cash-button" text="+$15,000 Firma" class="debug-mini-button debug-mini-positive debug-split-left" />
+                    <ui:Button name="debug-sub-cash-button" text="-$5,000 Koszt firmy" class="debug-mini-button debug-mini-danger" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="debug-split-row debug-split-row-last">
+                    <ui:Button name="debug-jump-day5-button" text="Dzień 5 (Wieczór)" class="debug-mini-button debug-mini-amber debug-split-left" />
+                    <ui:Button name="debug-restart-button" text="Restart Dnia 1" class="debug-mini-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

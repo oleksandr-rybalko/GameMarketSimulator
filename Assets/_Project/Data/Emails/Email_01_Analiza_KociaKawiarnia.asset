@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_01_Analiza_KociaKawiarnia
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_kocia_kawiarnia
+  category: 1
+  milestoneIndex: -1
+  senderName: "Marek Kowalski \u2014 Analityk Rynku"
+  subject: "Analiza gry: \u201EKocia Kawiarnia: Pixel Brew\u201D"
+  bodyText: "Dobry wyb\xF3r na spokojne otwarcie katalogu! \u201EKocia Kawiarnia:
+    Pixel Brew\u201D (Mruczek Studio) trafia do wiernej widowni cozy:\n\nRekomendacje
+    dla tytu\u0142u:\n\u2022 Segment cenowy: gra bud\u017Cetowa \u2014 spo\u0142eczno\u015B\u0107
+    oczekuje przyst\u0119pnej wyceny bez zawy\u017Cania mar\u017Cy.\n\u2022 Serwery:
+    Singleplayer \u2014 brak koszt\xF3w infrastruktury sieciowej.\n\u2022 Wskaz\xF3wka:
+    Wczesny \u201EPatch i optymalizacja\u201D podniesie ocen\u0119 graczy i utrzyma
+    stabiln\u0105 sprzeda\u017C."
+  relatedOfferId: offer_kocia_kawiarnia

@@ -1,0 +1,1207 @@
+/* Hybrid C Office Monitor UI (Warm Industrial Graphite #1B1816 / #241F1C + Paper Cards #F2E6D0 / #E8D8BC + Amber Accents #D9822B). */
+
+.office-overlay-root {
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 54px;
+}
+
+.office-monitor-assembly {
+    width: 1320px;
+    align-items: center;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.office-monitor-bezel {
+    width: 1320px;
+    height: 736px;
+    padding: 13px 14px 17px 14px;
+    background-color: rgb(27, 24, 22);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-right-width: 5px;
+    border-bottom-width: 6px;
+    border-color: rgb(12, 10, 9);
+    border-radius: 4px;
+    flex-direction: column;
+}
+
+.monitor-power-led {
+    position: absolute;
+    right: 18px;
+    bottom: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 4px;
+    background-color: rgb(224, 145, 50);
+}
+
+.monitor-stand-neck {
+    width: 108px;
+    height: 32px;
+    background-color: rgb(38, 33, 29);
+    border-left-width: 2px;
+    border-right-width: 4px;
+    border-color: rgb(12, 10, 9);
+}
+
+.monitor-stand-base {
+    width: 296px;
+    height: 16px;
+    background-color: rgb(30, 26, 23);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-color: rgb(10, 8, 7);
+    border-radius: 2px;
+}
+
+.office-monitor-frame {
+    flex-grow: 1;
+    background-color: rgb(56, 50, 44);
+    border-width: 2px;
+    border-color: rgb(16, 14, 12);
+    border-radius: 2px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+/* ---------------- Top Firm Header Bar (NO Personal Cash!) ---------------- */
+
+.office-topbar {
+    height: 54px;
+    padding: 0 18px;
+    background-color: rgb(27, 24, 22);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(14, 12, 10);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.topbar-left {
+    flex-direction: row;
+    align-items: center;
+}
+
+.milestone-day-label {
+    color: rgb(242, 230, 208);
+    font-size: 17px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+}
+
+.milestone-sale-badge {
+    margin-left: 10px;
+    padding: 3px 8px;
+    border-radius: 2px;
+    background-color: rgb(217, 130, 43);
+    border-width: 1px;
+    border-color: rgb(14, 12, 10);
+    color: rgb(27, 24, 22);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+.topbar-stats {
+    flex-direction: row;
+    align-items: center;
+}
+
+.stat-pill {
+    padding: 5px 14px;
+    margin-right: 14px;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(12, 10, 9);
+    font-size: 14px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+.stat-pill-company {
+    background-color: rgb(224, 145, 50);
+    color: rgb(27, 24, 22);
+}
+
+.stat-pill-company-up {
+    background-color: rgb(88, 166, 84);
+    color: rgb(20, 24, 18);
+}
+
+.stat-pill-company-low {
+    background-color: rgb(198, 62, 52);
+    color: rgb(255, 248, 242);
+}
+
+.stat-pill-reputation {
+    margin-right: 0;
+    background-color: rgb(46, 40, 35);
+    color: rgb(242, 230, 208);
+}
+
+.end-shift-button {
+    height: 36px;
+    padding: 0 18px;
+    margin: 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(12, 10, 9);
+    background-color: rgb(192, 52, 42);
+    color: rgb(255, 248, 240);
+    font-size: 13px;
+    -unity-font-style: bold;
+    letter-spacing: 0.5px;
+}
+
+.end-shift-button:hover {
+    background-color: rgb(214, 66, 54);
+}
+
+.end-shift-button:active {
+    background-color: rgb(162, 42, 34);
+}
+
+/* ---------------- 3 Tactile Navigation Tabs ---------------- */
+
+.office-navbar {
+    height: 54px;
+    padding: 8px 20px 6px 20px;
+    background-color: rgb(44, 39, 34);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(20, 17, 15);
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.office-inbox-tab-wrap {
+    flex-direction: row;
+    align-items: center;
+}
+
+.office-nav-tab {
+    width: 382px;
+    height: 38px;
+    padding: 0 18px;
+    margin: 0 14px 0 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(16, 14, 12);
+    background-color: rgb(74, 67, 60);
+    color: rgb(236, 224, 204);
+    font-size: 15px;
+    -unity-font-style: bold;
+    letter-spacing: 0.6px;
+}
+
+.office-nav-tab-last {
+    margin-right: 0;
+}
+
+.office-nav-tab:hover {
+    background-color: rgb(92, 83, 74);
+}
+
+.office-nav-tab-active {
+    background-color: rgb(224, 145, 50);
+    border-color: rgb(14, 12, 10);
+    color: rgb(27, 24, 22);
+}
+
+.office-nav-tab-active:hover {
+    background-color: rgb(235, 158, 62);
+}
+
+.inbox-unread-badge {
+    min-width: 22px;
+    height: 22px;
+    padding: 1px 6px;
+    margin-left: -28px;
+    margin-right: 6px;
+    margin-top: -14px;
+    border-radius: 2px;
+    background-color: rgb(196, 52, 42);
+    border-width: 2px;
+    border-color: rgb(14, 12, 10);
+    color: rgb(255, 250, 242);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* ---------------- Workspaces ---------------- */
+
+.office-workspace {
+    flex-grow: 1;
+    padding: 12px 18px 8px 18px;
+    background-color: rgb(56, 50, 44);
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.office-scroll {
+    flex-grow: 1;
+}
+
+.empty-state-box {
+    margin: 48px 80px;
+    padding: 28px 24px;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(20, 17, 15);
+    border-radius: 3px;
+    align-items: center;
+    justify-content: center;
+}
+
+.empty-state-label {
+    color: rgb(30, 25, 22);
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+/* ---------------- Tab 1: Rynek licencji (3-Column Paper Cards) ---------------- */
+
+.offers-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2px 0 8px 0;
+}
+
+.offer-card {
+    width: 392px;
+    margin: 0 8px 14px 8px;
+    padding: 11px;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 3px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.offer-title-box {
+    min-height: 62px;
+    padding: 7px 10px;
+    margin-bottom: 9px;
+    background-color: rgb(54, 48, 42);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.offer-title-label {
+    color: rgb(246, 236, 218);
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0 0 2px 0;
+}
+
+.offer-subtitle-label {
+    color: rgb(214, 196, 170);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+}
+
+.offer-cover-frame {
+    height: 214px;
+    margin-bottom: 8px;
+    background-color: rgb(27, 24, 22);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.offer-cover-image {
+    width: 100%;
+    height: 100%;
+}
+
+.offer-mode-badge {
+    position: absolute;
+    left: 7px;
+    top: 7px;
+    padding: 3px 8px;
+    border-radius: 2px;
+    border-width: 2px;
+    border-color: rgb(16, 13, 11);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+.mode-badge-single {
+    background-color: rgb(46, 40, 35);
+    color: rgb(242, 230, 208);
+}
+
+.mode-badge-multi {
+    background-color: rgb(206, 104, 34);
+    color: rgb(255, 250, 240);
+}
+
+.offer-expiry-badge {
+    position: absolute;
+    right: 7px;
+    bottom: 7px;
+    padding: 4px 9px;
+    border-radius: 2px;
+    background-color: rgb(186, 44, 38);
+    border-width: 2px;
+    border-color: rgb(16, 13, 11);
+    color: rgb(255, 248, 240);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+.offer-stats-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 2px;
+    margin-bottom: 6px;
+}
+
+.offer-stat-chip {
+    padding: 2px 5px;
+    margin: 0 2px 3px 2px;
+    border-radius: 2px;
+    background-color: rgb(242, 230, 208);
+    border-width: 1px;
+    border-color: rgb(120, 104, 84);
+    color: rgb(30, 25, 22);
+    font-size: 10px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.offer-footer-col {
+    padding-top: 4px;
+    align-items: stretch;
+    flex-direction: column;
+}
+
+.offer-cost-label {
+    color: rgb(30, 25, 22);
+    font-size: 22px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0 0 6px 0;
+}
+
+.offer-funds-warning {
+    color: rgb(178, 38, 30);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0 0 5px 0;
+}
+
+.buy-license-button {
+    height: 40px;
+    padding: 0 16px;
+    margin: 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(16, 13, 11);
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+    font-size: 15px;
+    -unity-font-style: bold;
+    letter-spacing: 0.5px;
+}
+
+.buy-license-button:hover {
+    background-color: rgb(232, 148, 56);
+}
+
+.buy-license-button:active {
+    background-color: rgb(192, 112, 32);
+}
+
+.buy-license-button:disabled {
+    background-color: rgb(156, 144, 128);
+    border-color: rgb(68, 60, 52);
+    color: rgb(82, 74, 66);
+}
+
+/* ---------------- Tab 2: Moje gry (Two-Column Hybrid C Layout) ---------------- */
+
+.portfolio-row-container {
+    margin-bottom: 16px;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.portfolio-summary-card {
+    width: 368px;
+    margin-right: 18px;
+    padding: 12px;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 3px;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.portfolio-title-box {
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    background-color: rgb(54, 48, 42);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.portfolio-title-label {
+    color: rgb(246, 236, 218);
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0 0 2px 0;
+}
+
+.portfolio-genre-label {
+    color: rgb(214, 196, 170);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+}
+
+.portfolio-cover-frame {
+    height: 212px;
+    margin-bottom: 10px;
+    background-color: rgb(27, 24, 22);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.portfolio-cover-image {
+    width: 100%;
+    height: 100%;
+}
+
+.portfolio-rating-badge {
+    position: absolute;
+    right: 7px;
+    bottom: 7px;
+    padding: 4px 10px;
+    border-radius: 2px;
+    background-color: rgb(224, 145, 50);
+    border-width: 2px;
+    border-color: rgb(16, 13, 11);
+    color: rgb(27, 24, 22);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.portfolio-metrics-list {
+    padding-top: 2px;
+    flex-direction: column;
+}
+
+.portfolio-metric-line {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.portfolio-metric-line-last {
+    margin-bottom: 0;
+    padding-top: 4px;
+    border-top-width: 1px;
+    border-top-color: rgba(54, 45, 38, 0.32);
+}
+
+.portfolio-metric-key {
+    color: rgb(42, 35, 30);
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.portfolio-metric-val {
+    color: rgb(27, 24, 22);
+    font-size: 16px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.portfolio-profit-positive {
+    color: rgb(32, 116, 46);
+}
+
+.portfolio-profit-negative {
+    color: rgb(168, 40, 32);
+}
+
+/* Right Column: Zarządzanie */
+
+.portfolio-manage-card {
+    flex-grow: 1;
+    padding: 12px 16px;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 3px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.portfolio-manage-header {
+    height: 44px;
+    margin-bottom: 10px;
+    background-color: rgb(54, 48, 42);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+    align-items: center;
+    justify-content: center;
+}
+
+.portfolio-manage-title {
+    color: rgb(242, 230, 208);
+    font-size: 17px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.hybrid-slider-block {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    background-color: rgb(242, 230, 208);
+    border-width: 2px;
+    border-color: rgb(54, 48, 42);
+    border-radius: 2px;
+    flex-direction: column;
+}
+
+.hybrid-slider-top-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.hybrid-slider-left-labels {
+    flex-direction: row;
+    align-items: center;
+}
+
+.hybrid-slider-title {
+    color: rgb(30, 25, 22);
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin: 0 12px 0 0;
+}
+
+.hybrid-slider-value {
+    color: rgb(27, 24, 22);
+    font-size: 19px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.price-reaction-pill {
+    padding: 3px 10px;
+    border-radius: 2px;
+    border-width: 1px;
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.price-reaction-fair {
+    background-color: rgba(46, 138, 62, 0.18);
+    border-color: rgb(42, 122, 56);
+    color: rgb(26, 104, 40);
+}
+
+.price-reaction-expensive {
+    background-color: rgba(217, 130, 43, 0.24);
+    border-color: rgb(176, 98, 18);
+    color: rgb(138, 74, 8);
+}
+
+.price-reaction-ripoff {
+    background-color: rgba(196, 52, 42, 0.20);
+    border-color: rgb(178, 38, 30);
+    color: rgb(158, 26, 20);
+}
+
+.hybrid-slider {
+    margin: 4px 0 2px 0;
+}
+
+.hybrid-slider .unity-base-slider__tracker {
+    height: 12px;
+    margin-top: -6px;
+    background-color: rgb(74, 67, 60);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 2px;
+}
+
+.hybrid-slider .unity-base-slider__dragger {
+    width: 18px;
+    height: 28px;
+    margin-top: -14px;
+    background-color: rgb(217, 130, 43);
+    border-width: 2px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 3px;
+}
+
+.hybrid-slider:hover .unity-base-slider__dragger {
+    background-color: rgb(235, 154, 62);
+}
+
+/* Tactical Actions */
+
+.tactical-actions-block {
+    margin-top: 4px;
+    flex-direction: column;
+}
+
+.tactical-section-caption {
+    color: rgb(30, 25, 22);
+    font-size: 14px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0 0 8px 0;
+}
+
+.tactical-btn {
+    height: 40px;
+    padding: 0 14px;
+    margin: 0 0 8px 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(18, 15, 13);
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.tactical-btn-marketing {
+    background-color: rgb(222, 148, 56);
+    color: rgb(27, 24, 22);
+}
+
+.tactical-btn-marketing:hover {
+    background-color: rgb(235, 162, 70);
+}
+
+.tactical-btn-patch {
+    background-color: rgb(142, 158, 108);
+    color: rgb(24, 26, 20);
+}
+
+.tactical-btn-patch:hover {
+    background-color: rgb(158, 174, 122);
+}
+
+.tactical-btn-mtx {
+    margin-bottom: 0;
+    background-color: rgb(204, 56, 50);
+    color: rgb(27, 18, 18);
+}
+
+.tactical-btn-mtx:hover {
+    background-color: rgb(220, 70, 64);
+}
+
+.tactical-btn-mtx-active {
+    background-color: rgb(148, 28, 24);
+    color: rgb(255, 246, 240);
+}
+
+.tactical-btn:disabled {
+    background-color: rgb(172, 160, 142);
+    border-color: rgb(88, 78, 68);
+    color: rgb(92, 82, 72);
+}
+
+/* ---------------- Tab 3: Poczta (Split Hybrid C Layout) ---------------- */
+
+.office-inbox-layout {
+    flex-direction: row;
+}
+
+.inbox-list-section {
+    width: 356px;
+    margin-right: 16px;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.inbox-list-header-box {
+    height: 44px;
+    margin-bottom: 10px;
+    background-color: rgb(46, 40, 35);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(16, 13, 11);
+    border-radius: 3px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.inbox-list-header-title {
+    color: rgb(242, 230, 208);
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.inbox-list-scroll {
+    flex-grow: 1;
+}
+
+.inbox-item-card {
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    background-color: rgb(74, 67, 60);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(16, 13, 11);
+    flex-direction: column;
+    align-items: center;
+}
+
+.inbox-item-card:hover {
+    background-color: rgb(92, 83, 74);
+}
+
+.inbox-item-unread {
+    border-color: rgb(217, 130, 43);
+}
+
+.inbox-item-selected {
+    background-color: rgb(242, 230, 208);
+    border-color: rgb(16, 13, 11);
+}
+
+.inbox-item-top-row {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.inbox-item-tag-pill {
+    padding: 2px 8px;
+    border-radius: 2px;
+    background-color: rgb(46, 40, 35);
+    border-width: 1px;
+    border-color: rgb(16, 13, 11);
+    color: rgb(242, 230, 208);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+.inbox-item-unread-dot {
+    margin-left: 6px;
+    padding: 2px 6px;
+    border-radius: 2px;
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+.inbox-item-sender {
+    color: rgb(216, 202, 182);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0 0 3px 0;
+}
+
+.inbox-item-selected .inbox-item-sender {
+    color: rgb(62, 52, 44);
+}
+
+.inbox-item-subject {
+    color: rgb(248, 240, 226);
+    font-size: 14px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0;
+}
+
+.inbox-item-selected .inbox-item-subject {
+    color: rgb(27, 24, 22);
+}
+
+/* Right Email Reader Card */
+
+.inbox-reader-section {
+    flex-grow: 1;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+    border-color: rgb(16, 13, 11);
+    border-radius: 3px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.inbox-reader-header {
+    padding: 14px 18px;
+    background-color: rgb(54, 48, 42);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(18, 15, 13);
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.inbox-reader-avatar {
+    width: 74px;
+    height: 74px;
+    margin-right: 16px;
+    border-radius: 3px;
+    border-width: 2px;
+    border-color: rgb(217, 130, 43);
+    background-color: rgb(36, 31, 28);
+    -unity-background-scale-mode: scale-and-crop;
+    flex-shrink: 0;
+}
+
+.inbox-reader-header-meta {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-direction: column;
+}
+
+.inbox-reader-top-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.inbox-cat-pill {
+    padding: 2px 8px;
+    border-radius: 2px;
+    border-width: 1px;
+    border-color: rgb(16, 13, 11);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+.inbox-cat-strategy {
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+}
+
+.inbox-cat-morning {
+    background-color: rgb(224, 156, 62);
+    color: rgb(27, 24, 22);
+}
+
+.inbox-cat-analysis {
+    background-color: rgb(242, 230, 208);
+    color: rgb(30, 25, 22);
+}
+
+.inbox-cat-alert {
+    background-color: rgb(196, 52, 42);
+    color: rgb(255, 248, 240);
+}
+
+.inbox-cat-community {
+    background-color: rgb(128, 152, 96);
+    color: rgb(24, 26, 20);
+}
+
+.inbox-reader-date {
+    color: rgb(206, 190, 168);
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.inbox-reader-subject {
+    color: rgb(248, 240, 226);
+    font-size: 18px;
+    -unity-font-style: bold;
+    white-space: normal;
+    margin: 0 0 4px 0;
+}
+
+.inbox-reader-sender {
+    color: rgb(224, 184, 134);
+    font-size: 13px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.inbox-reader-scroll {
+    flex-grow: 1;
+    padding: 16px 20px;
+}
+
+.inbox-reader-content {
+    flex-direction: column;
+}
+
+.inbox-paragraph-label {
+    color: rgb(30, 25, 22);
+    font-size: 15px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-paragraph-spacing: 6px;
+    margin: 0 0 12px 0;
+}
+
+.inbox-recommendation-card {
+    margin: 2px 0 12px 0;
+    padding: 12px 15px;
+    border-radius: 2px;
+    background-color: rgb(220, 178, 108);
+    border-width: 2px;
+    border-color: rgb(138, 96, 38);
+    flex-direction: column;
+}
+
+.inbox-recommendation-label {
+    color: rgb(27, 22, 18);
+    font-size: 14px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-paragraph-spacing: 6px;
+    margin: 0;
+}
+
+.inbox-warning-card {
+    margin: 2px 0 12px 0;
+    padding: 12px 15px;
+    border-radius: 2px;
+    background-color: rgb(228, 172, 152);
+    border-width: 2px;
+    border-color: rgb(168, 48, 38);
+    flex-direction: column;
+}
+
+.inbox-warning-label {
+    color: rgb(58, 16, 14);
+    font-size: 14px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-paragraph-spacing: 6px;
+    margin: 0;
+}
+
+.inbox-reader-body {
+    color: rgb(30, 25, 22);
+    font-size: 15px;
+    white-space: normal;
+    margin: 0;
+}
+
+/* ---------------- Day 1 Briefing Card (Warm Hybrid C Styling) ---------------- */
+
+.office-briefing-card {
+    position: absolute;
+    right: 22px;
+    bottom: 34px;
+    width: 500px;
+    background-color: rgb(242, 230, 208);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+    border-color: rgb(16, 13, 11);
+    border-radius: 3px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.office-briefing-top-strip {
+    padding: 6px 14px;
+    background-color: rgb(27, 24, 22);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(217, 130, 43);
+    flex-direction: row;
+    align-items: center;
+}
+
+.office-briefing-live-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.office-briefing-rec-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: rgb(217, 130, 43);
+    margin-right: 8px;
+}
+
+.office-briefing-tag-label {
+    color: rgb(224, 145, 50);
+    font-size: 10px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.office-briefing-speaker-row {
+    padding: 10px 14px 6px 14px;
+    background-color: rgb(54, 48, 42);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(18, 15, 13);
+    flex-direction: row;
+    align-items: center;
+}
+
+.office-briefing-avatar {
+    width: 48px;
+    height: 48px;
+    margin-right: 12px;
+    border-radius: 3px;
+    border-width: 2px;
+    border-color: rgb(217, 130, 43);
+    background-color: rgb(27, 24, 22);
+    -unity-background-scale-mode: scale-and-crop;
+    flex-shrink: 0;
+}
+
+.office-briefing-speaker-meta {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-direction: column;
+}
+
+.office-briefing-sender-label {
+    color: rgb(224, 184, 134);
+    font-size: 11px;
+    -unity-font-style: bold;
+    margin: 0 0 2px 0;
+}
+
+.office-briefing-title-label {
+    color: rgb(246, 236, 218);
+    font-size: 14px;
+    -unity-font-style: bold;
+    white-space: normal;
+    margin: 0;
+}
+
+.office-briefing-body-label {
+    padding: 10px 14px;
+    color: rgb(30, 25, 22);
+    font-size: 12px;
+    white-space: normal;
+    -unity-paragraph-spacing: 4px;
+    margin: 0;
+}
+
+.office-briefing-footer {
+    padding: 8px 14px 12px 14px;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.office-briefing-confirm-button {
+    height: 34px;
+    padding: 0 18px;
+    margin: 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(16, 13, 11);
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.office-briefing-confirm-button:hover {
+    background-color: rgb(232, 148, 56);
+}
+
+/* ---------------- Bottom Status Bar ---------------- */
+
+.office-statusbar {
+    height: 26px;
+    padding: 0 16px;
+    background-color: rgb(27, 24, 22);
+    border-top-width: 2px;
+    border-top-color: rgb(16, 14, 12);
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.statusbar-right-label {
+    color: rgb(214, 198, 176);
+    font-size: 11px;
+    margin: 0;
+}

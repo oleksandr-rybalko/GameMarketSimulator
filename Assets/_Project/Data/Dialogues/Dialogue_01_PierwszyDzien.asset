@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_01_PierwszyDzien
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_01
+  milestoneIndex: 0
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "Hej Panie Prezesie! W\u0142a\u015Bnie zamkn\u0119\u0142am kawiarni\u0119,
+    dojecha\u0142am motocyklem do mojego mieszkania i zdj\u0119\u0142am kask \u2014
+    a ma\u0142a Pianka od progu wspina si\u0119 po mojej kurtce! Jak min\u0105\u0142
+    Tw\xF3j pierwszy dzie\u0144 we w\u0142asnym wydawnictwie po drugiej stronie miasta?"
+  hasVoiceMessage: 1
+  voiceDurationLabel: 0:04
+  voiceTranscript: "\u201ES\u0142yszysz ten ma\u0142y traktorek w tle? Pianka ugniata
+    m\xF3j r\u0119kopis powie\u015Bci i ka\u017Ce zapyta\u0107, czy nie zjad\u0142e\u015B
+    dzi\u015B ze stresu wszystkich d\u0142ugopis\xF3w w biurze!\u201D"
+  voiceMessageClip: {fileID: 0}
+  attachmentPhoto: {fileID: 0}
+  attachmentCaption: 
+  coldMessageOverride: "Wr\xF3ci\u0142am ze zmiany w kawiarni do siebie. Widzia\u0142am,
+    co dzieje si\u0119 wok\xF3\u0142 Twojej firmy. Nie mam dzi\u015B si\u0142y na
+    d\u0142ugie rozmowy."
+  choices:
+  - replyText: "Emocji co niemiara, ale ruszyli\u015Bmy! Odpocznij po zmianie za
+      barem, uca\u0142uj Piank\u0119 i opowiedz, jak idzie nowy rozdzia\u0142 ksi\u0105\u017Cki."
+    followUpText: "Ooo, pami\u0119tasz o moim rozdziale! Napisa\u0142am dzi\u015B
+      dwie strony na zapleczu mi\u0119dzy jednym flat white a drugim. Jutro trzymam
+      kciuki za Twoje gry <3"
+    relationshipDelta: 4
+    ethicsDelta: 2
+  - replyText: "Ledwo mam czas spojrze\u0107 w telefon, siedz\u0119 u siebie nad
+      kalkulacj\u0105 mar\u017Cy. Pogadamy kiedy indziej."
+    followUpText: "Pierwszy dzie\u0144 i ju\u017C przegrywam z Excelem na odleg\u0142o\u015B\u0107?
+      Ech... tylko nie zarwij ca\u0142ej nocy nad tymi tabelkami."
+    relationshipDelta: -5
+    ethicsDelta: 0

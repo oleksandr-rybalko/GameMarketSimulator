@@ -1,0 +1,37 @@
+# Project Rules: Game Market Simulator (Unity 6.3 LTS)
+
+## 1. Tech Stack & Environment
+- **Engine:** Unity 6.3 LTS, Universal Render Pipeline (Template: Universal 2D).
+- **Target Resolution:** 1920x1080 (16:9), PC (Windows) + WebGL compatibility.
+- **UI Framework:** UI Toolkit (`UnityEngine.UIElements`, `.uxml`, `.uss`). NEVER use legacy uGUI (`Canvas`, `UnityEngine.UI`, `TextMeshPro`) unless explicitly instructed.
+- **Input:** UI Toolkit handles all mouse/pointer interaction natively. Do NOT use legacy `UnityEngine.Input` (`Input.GetKey`, `Input.mousePosition`) because Unity 6 uses the New Input System by default.
+- **Language:** All C# code, identifiers, filenames, and comments must be in **English**. In-game UI text / sample content in ScriptableObjects can be in **Polish** (matching the university GDD) or English as requested per step — default to **Polish** for player-facing strings.
+
+## 2. Code-First & Inspector-Free Philosophy
+- You CANNOT click in the Unity Inspector. Therefore, NEVER leave manual scene wiring steps for the user.
+- Every new scene object, component reference, `UIDocument`, `PanelSettings`, or `ScriptableObject` database link MUST be automatically wired by an Editor script under the menu `Tools/Game Market Simulator/`.
+- All ScriptableObject assets and placeholder PNG sprites must be generated via Editor scripts (`AssetDatabase`, `SerializedObject`, `Texture2D.EncodeToPNG`).
+- When modifying assets in Editor scripts, always call `EditorUtility.SetDirty()`, `AssetDatabase.SaveAssets()`, and `AssetDatabase.Refresh()`.
+
+## 3. Architectural Boundaries (Strict Separation)
+- **Simulation Layer (`Assets/_Project/Scripts/Simulation/`):** Pure C# classes ONLY. NEVER import `UnityEngine` here (except `System` and pure data structs). Must not inherit from `MonoBehaviour`.
+- **Data Layer (`Assets/_Project/Scripts/Data/`):** ScriptableObjects (immutable config/content templates) and plain C# DTOs/Runtime state models.
+- **Core Layer (`Assets/_Project/Scripts/Core/`):** `GameBootstrap` (Composition Root), `ServiceLocator`, typed `EventBus`, and `GameStateMachine`.
+- **World2D Layer (`Assets/_Project/Scripts/World2D/`):** Thin `MonoBehaviour` views subscribing to `EventBus` to toggle 2D backgrounds, lighting tint, screen fade, and desk decoration sprites.
+- **UI Layer (`Assets/_Project/Scripts/UI/`):** Presenters that bind `VisualElement` queries (`Q<Button>`, `Q<Label>`, `Q<Slider>`) from UXML to Simulation commands and `EventBus` events. No business math inside UI presenters.
+
+## 4. Coding Standards & Unity 6 Best Practices
+- Use namespaces matching folders: `GameMarketSim.Core`, `GameMarketSim.Simulation`, `GameMarketSim.Data`, `GameMarketSim.World2D`, `GameMarketSim.UI`, `GameMarketSim.Editor`.
+- NEVER use `GameObject.Find`, `FindObjectOfType`, or `SendMessage`. Use `ServiceLocator` or explicit injection from `GameBootstrap`.
+- Always unsubscribe from `EventBus` and UI callbacks in `OnDisable()` / `Dispose()` to prevent memory leaks.
+- Keep `System.IO.File` strictly inside `Scripts/Editor/`. For runtime saves, use `JsonUtility` + `PlayerPrefs` (WebGL-safe).
+- Check for Unity 6 API compatibility (e.g., use `FindFirstObjectByType` only inside Editor setup scripts if needed, never deprecated `FindObjectOfType`).
+- For UXML/USS: keep layouts responsive within a 1920x1080 reference panel (`PanelSettings` with `ScaleWithScreenSize`). Avoid hardcoding pixel positions where Flexbox (`flex-grow`, `flex-direction`, `justify-content`) works better.
+
+## 5. Workflow Discipline
+- Work strictly ONE step at a time from `PLAN.md`.
+- Do NOT implement features from future stages (Stage 2/3) while building Stage 1 MVP.
+- After completing a step, output a short verification checklist:
+  1. Which menu command to run in Unity (e.g., `Tools/Game Market Simulator/Setup All`).
+  2. What to click after pressing Play.
+  3. Expected visible result.

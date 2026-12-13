@@ -1,0 +1,57 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ShellMenu.uss" />
+
+    <ui:VisualElement name="shell-root" picking-mode="Ignore" class="shell-root">
+
+        <!-- Top-Left In-Game Pause Trigger (Office & Apartment) -->
+        <ui:Button name="hud-menu-button" text="Menu" class="hud-menu-button hidden" />
+
+        <!-- Fullscreen Main Menu over Darkened Office Background -->
+        <ui:VisualElement name="main-menu-backdrop" picking-mode="Position" class="main-menu-backdrop hidden">
+            <ui:VisualElement name="main-menu-panel" picking-mode="Position" class="main-menu-panel">
+
+                <ui:VisualElement class="main-menu-header">
+                    <ui:Label text="ROZDZIAŁ 1 • WYDAWNICTWO INDIE" class="main-menu-kicker" />
+                    <ui:Label text="GAME MARKET SIMULATOR" class="main-menu-title" />
+                    <ui:Label text="Symulator niezależnego wydawcy gier" class="main-menu-subtitle" />
+                </ui:VisualElement>
+
+                <!-- 4 Centered Main Menu Buttons -->
+                <ui:VisualElement name="main-menu-buttons-view" class="main-menu-body">
+                    <ui:Button name="menu-new-game-button" text="Nowa gra" class="shell-btn shell-btn-primary" />
+                    <ui:Button name="menu-credits-button" text="Twórcy gry" class="shell-btn" />
+                    <ui:Button name="menu-sound-button" text="Dźwięk: WŁ" class="shell-btn" />
+                    <ui:Button name="menu-quit-button" text="Wyjście" class="shell-btn shell-btn-last" />
+                </ui:VisualElement>
+
+                <!-- Credits Card View -->
+                <ui:VisualElement name="main-menu-credits-view" class="main-menu-body hidden">
+                    <ui:VisualElement class="credits-card">
+                        <ui:Label text="TWÓRCY GRY" class="credits-heading" />
+                        <ui:Label text="Autor projektu: Oleksandr Rybalko (nr albumu: 430673)" class="credits-line-author" />
+                        <ui:Label text="Wydział Matematyki i Informatyki, Uniwersytet Łódzki" class="credits-line-faculty" />
+                        <ui:Label text="Projektowanie gier wideo • 2026" class="credits-line-course" />
+                    </ui:VisualElement>
+                    <ui:Button name="credits-back-button" text="Powrót" class="shell-btn shell-btn-primary shell-btn-last" />
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Compact Pause Modal (Esc / Menu) -->
+        <ui:VisualElement name="pause-backdrop" picking-mode="Position" class="pause-backdrop hidden">
+            <ui:VisualElement name="pause-modal" picking-mode="Position" class="pause-modal">
+                <ui:VisualElement class="pause-header">
+                    <ui:Label text="PAUZA" class="pause-title" />
+                </ui:VisualElement>
+                <ui:VisualElement class="pause-body">
+                    <ui:Button name="pause-resume-button" text="Wznów" class="shell-btn shell-btn-primary" />
+                    <ui:Button name="pause-sound-button" text="Dźwięk: WŁ" class="shell-btn" />
+                    <ui:Button name="pause-main-menu-button" text="Menu główne" class="shell-btn shell-btn-last" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

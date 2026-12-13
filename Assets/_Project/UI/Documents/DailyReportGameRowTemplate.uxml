@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/DailyReport.uss" />
+
+    <ui:VisualElement name="game-report-row-root" class="game-report-row">
+        <ui:Label name="row-game-title" text="Tytuł gry" class="row-game-title" />
+        <ui:Label name="row-units-label" text="0 szt." class="row-col-units" />
+        <ui:Label name="row-net-profit-label" text="+$0" class="row-col-profit value-positive" />
+        <ui:Label name="row-rating-label" text="Ocena: 75% (+0%)" class="row-col-rating" />
+    </ui:VisualElement>
+</ui:UXML>

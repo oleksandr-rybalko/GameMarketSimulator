@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88459031c39ca6441a2fafcf20e88556, type: 3}
+  m_Name: Offer_03_StacjaOrbita
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.GameOfferSO
+  id: offer_stacja_orbita
+  title: 'Stacja Orbita: Co-op'
+  developerName: Kometa Games
+  genre: Survival / Kooperacja
+  licenseCost: 5200
+  suggestedPrice: 25
+  baseDemand: 680
+  qualityScore: 81
+  isMultiplayer: 1
+  unlockMilestoneIndex: 1
+  pitchDescription: "Kooperacyjny survival dla 4 graczy na uszkodzonej stacji kosmicznej.
+    Tryb sieciowy wymaga bud\u017Cetu na serwery!"
+  coverArt: {fileID: 21300000, guid: 58f6386aa038a04498fbfdc254c09fa2, type: 3}

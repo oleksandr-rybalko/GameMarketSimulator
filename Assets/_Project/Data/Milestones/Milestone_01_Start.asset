@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8107c903a30a264c90e47f81f8ec21b, type: 3}
+  m_Name: Milestone_01_Start
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.MilestoneSO
+  index: 0
+  dateLabel: "Dzie\u0144 1 \u2014 5 Stycznia"
+  title: Start
+  daysSkipped: 0
+  rentDueAmount: 0
+  isSaleEvent: 0
+  description: "Otwarcie w\u0142asnego wydawnictwa gier indie. Czas podpisa\u0107
+    pierwsze kontrakty wydawnicze."

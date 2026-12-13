@@ -1,0 +1,73 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ThemeDarkOffice.uss" />
+
+    <ui:VisualElement name="portfolio-card-root" class="portfolio-row-container">
+
+        <!-- Left Paper Card: Cover Art & Game Summary -->
+        <ui:VisualElement class="portfolio-summary-card">
+            <ui:VisualElement class="portfolio-title-box">
+                <ui:Label name="owned-title" text="Tytuł gry" class="portfolio-title-label" />
+                <ui:Label name="owned-genre" text="Gatunek" class="portfolio-genre-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="portfolio-cover-frame">
+                <ui:Image name="owned-cover-image" class="portfolio-cover-image" />
+                <ui:Label name="owned-mode-badge" text="Singleplayer" class="offer-mode-badge mode-badge-single" />
+                <ui:Label name="owned-rating-badge" text="Ocena graczy: 75%" class="portfolio-rating-badge" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="portfolio-metrics-list">
+                <ui:VisualElement class="portfolio-metric-line">
+                    <ui:Label text="Licencja:" class="portfolio-metric-key" />
+                    <ui:Label name="owned-license-paid" text="$2,200" class="portfolio-metric-val" />
+                </ui:VisualElement>
+                <ui:VisualElement class="portfolio-metric-line">
+                    <ui:Label text="Aktywni gracze:" class="portfolio-metric-key" />
+                    <ui:Label name="owned-active-players" text="0" class="portfolio-metric-val" />
+                </ui:VisualElement>
+                <ui:VisualElement class="portfolio-metric-line portfolio-metric-line-last">
+                    <ui:Label text="Bilans:" class="portfolio-metric-key" />
+                    <ui:Label name="owned-net-profit-chip" text="-$2,200" class="portfolio-metric-val" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Right Paper Card: Zarządzanie (Pricing, Live Audience Reaction, Actions) -->
+        <ui:VisualElement class="portfolio-manage-card">
+            <ui:VisualElement class="portfolio-manage-header">
+                <ui:Label text="Zarządzanie" class="portfolio-manage-title" />
+            </ui:VisualElement>
+
+            <!-- Price Slider + Live Audience Reaction Indicator -->
+            <ui:VisualElement name="price-slider-group" class="hybrid-slider-block">
+                <ui:VisualElement class="hybrid-slider-top-row">
+                    <ui:VisualElement class="hybrid-slider-left-labels">
+                        <ui:Label name="price-slider-title" text="Cena gry" class="hybrid-slider-title" />
+                        <ui:Label name="price-reaction-label" text="Uczciwa cena" class="price-reaction-pill price-reaction-fair" />
+                    </ui:VisualElement>
+                    <ui:Label name="price-slider-value" text="$15" class="hybrid-slider-value" />
+                </ui:VisualElement>
+                <ui:Slider name="price-slider" low-value="5" high-value="60" value="15" class="hybrid-slider" />
+            </ui:VisualElement>
+
+            <!-- Server Budget Slider ($0 - $2,000), shown strictly when isMultiplayer == true -->
+            <ui:VisualElement name="server-budget-group" class="hybrid-slider-block hidden">
+                <ui:VisualElement class="hybrid-slider-top-row">
+                    <ui:Label name="server-slider-title" text="Budżet serwerów (Multiplayer)" class="hybrid-slider-title" />
+                    <ui:Label name="server-slider-value" text="$0" class="hybrid-slider-value" />
+                </ui:VisualElement>
+                <ui:Slider name="server-slider" low-value="0" high-value="2000" value="0" class="hybrid-slider" />
+            </ui:VisualElement>
+
+            <!-- Development & Monetization Buttons -->
+            <ui:VisualElement name="tactical-actions-group" class="tactical-actions-block">
+                <ui:Label text="Rozwój gry i monetyzacja" class="tactical-section-caption" />
+                <ui:Button name="action-marketing-button" text="Kampania marketingowa (-$1,000)" class="tactical-btn tactical-btn-marketing" />
+                <ui:Button name="action-patch-button" text="Patch i optymalizacja (-$800)" class="tactical-btn tactical-btn-patch" />
+                <ui:Button name="action-mtx-toggle-button" text="Agresywne mikropłatności" class="tactical-btn tactical-btn-mtx" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

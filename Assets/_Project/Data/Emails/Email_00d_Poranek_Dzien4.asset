@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_00d_Poranek_Dzien4
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_morning_day4
+  category: 3
+  milestoneIndex: 3
+  senderName: "Marek Kowalski \u2014 Tw\xF3j Analityk"
+  subject: "Poranny raport Dnia 4: SEZONOWA WYPRZEDA\u017B wystartowa\u0142a \u2014
+    pe\u0142na moc!"
+  bodyText: "Szefie, sklepy zap\u0142on\u0119\u0142y na zielono! Ruszy\u0142a Wielka
+    Wyprzeda\u017C Sezonowa i t\u0142umy graczy szturmuj\u0105 karty naszych tytu\u0142\xF3w.\n\nRekomendacja
+    na szczyt sprzeda\u017Cy:\n\u2022 Ustaw atrakcyjne ceny promocyjne (ok. $1\u2013$3
+    poni\u017Cej progu sugerowanego), aby wykr\u0119ci\u0107 rekordowy wolumen sprzedanych
+    kopii.\n\u2022 Uruchom \u201EKampani\u0119 marketingow\u0105\u201D dla naszego
+    najmocniejszego tytu\u0142u \u2014 w trakcie wyprzeda\u017Cy zwrot z promocji
+    jest najwy\u017Cszy! Sprawd\u017A te\u017C nowe hity na Rynku: \u201ETurbo Drift
+    1999\u201D oraz \u201ENeonowi Kurierzy Arena\u201D.\n\nUWAGA NA SERWERY: Ruch
+    online jest dzi\u015B znacznie wy\u017Cszy ni\u017C zwykle \u2014 koniecznie
+    zwi\u0119ksz Bud\u017Cet serwer\xF3w w grach sieciowych!\n\n\u2014 Marek Kowalski,
+    Dzia\u0142 Analiz"
+  relatedOfferId: 

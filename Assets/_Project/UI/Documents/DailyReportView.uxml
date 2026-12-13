@@ -1,0 +1,49 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/DailyReport.uss" />
+
+    <ui:VisualElement name="report-backdrop" picking-mode="Position" class="fullscreen-root report-backdrop hidden">
+        <ui:VisualElement name="report-modal" picking-mode="Position" class="report-modal">
+
+            <!-- Header: DZIEŃ X / 5 • PODSUMOWANIE + WYNIK DNIA -->
+            <ui:VisualElement name="report-header" class="report-header">
+                <ui:Label name="report-title-label" text="DZIEŃ 1 / 5 • PODSUMOWANIE" class="report-title-label" />
+                <ui:Label name="summary-company-net-value" text="WYNIK DNIA: +$0" class="report-day-result value-positive" />
+            </ui:VisualElement>
+
+            <!-- Compact Firm Games Table + Transparent Expense Breakdown -->
+            <ui:VisualElement class="report-body">
+                <ui:VisualElement name="report-empty-state" class="report-empty-box hidden">
+                    <ui:Label text="Brak wydanych gier w tej zmianie." class="report-empty-label" />
+                </ui:VisualElement>
+
+                <ui:ScrollView name="report-games-scroll" class="report-games-scroll" />
+
+                <!-- Footnote under games table -->
+                <ui:Label name="summary-servers-value" text="*Przychód gier uwzględnia już koszty serwerów: -$0" class="report-servers-footnote" />
+
+                <!-- Explicit Firm Operating Expenses -->
+                <ui:VisualElement class="report-expenses-box">
+                    <ui:VisualElement class="report-expense-line">
+                        <ui:Label name="summary-overhead-label" text="Zespół i biuro: -$1,200" class="report-expense-text" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="report-expense-line report-expense-line-last">
+                        <ui:Label name="summary-salary-label" text="Pensja wydawcy: -$800" class="report-expense-text" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Bottom Strip: Updated Budżet firmy -->
+                <ui:VisualElement class="report-bottom-stats-row">
+                    <ui:Label name="summary-prev-cash-value" text="Poprzedni budżet: $10,000" class="report-bottom-stat-left" />
+                    <ui:Label name="summary-company-cash-value" text="Budżet firmy: $10,000" class="report-bottom-stat-right" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Single Amber Action Button -->
+            <ui:VisualElement class="report-footer">
+                <ui:Button name="go-to-apartment-button" text="Wróć do domu (Wieczór)" class="go-apartment-button" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

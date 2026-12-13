@@ -1,0 +1,258 @@
+/* Hybrid C Shell Menu (Main Menu over darkened Office background + Credits card + Top-Left HUD Menu button & Esc Pause Modal). */
+
+.shell-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* ---------------- Top-Left In-Game Menu Button ---------------- */
+
+.hud-menu-button {
+    position: absolute;
+    left: 18px;
+    top: 16px;
+    height: 36px;
+    padding: 0 16px;
+    margin: 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(12, 10, 9);
+    background-color: rgb(27, 24, 22);
+    color: rgb(242, 230, 208);
+    font-size: 13px;
+    -unity-font-style: bold;
+    letter-spacing: 0.6px;
+}
+
+.hud-menu-button:hover {
+    background-color: rgb(46, 40, 35);
+    border-color: rgb(217, 130, 43);
+}
+
+.hud-menu-button:active {
+    background-color: rgb(20, 17, 15);
+}
+
+/* ---------------- Main Menu Backdrop & Card ---------------- */
+
+.main-menu-backdrop {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(18, 15, 13, 0.76);
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.main-menu-panel {
+    width: 600px;
+    background-color: rgb(27, 24, 22);
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-bottom-width: 8px;
+    border-right-width: 8px;
+    border-color: rgb(12, 10, 9);
+    border-radius: 4px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.main-menu-header {
+    padding: 26px 28px 22px 28px;
+    background-color: rgb(27, 24, 22);
+    border-bottom-width: 3px;
+    border-bottom-color: rgb(217, 130, 43);
+    align-items: center;
+    flex-direction: column;
+}
+
+.main-menu-kicker {
+    padding: 3px 10px;
+    margin-bottom: 10px;
+    border-radius: 2px;
+    background-color: rgba(217, 130, 43, 0.18);
+    border-width: 1px;
+    border-color: rgb(217, 130, 43);
+    color: rgb(224, 154, 66);
+    font-size: 11px;
+    -unity-font-style: bold;
+    letter-spacing: 1.2px;
+}
+
+.main-menu-title {
+    color: rgb(242, 230, 208);
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    letter-spacing: 1.2px;
+    margin: 0 0 6px 0;
+}
+
+.main-menu-subtitle {
+    color: rgb(214, 196, 170);
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+}
+
+.main-menu-body {
+    padding: 26px 46px 28px 46px;
+    background-color: rgb(242, 230, 208);
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.shell-btn {
+    height: 48px;
+    margin: 0 0 12px 0;
+    padding: 0 22px;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(16, 13, 11);
+    background-color: rgb(232, 216, 188);
+    color: rgb(27, 24, 22);
+    font-size: 16px;
+    -unity-font-style: bold;
+    letter-spacing: 0.4px;
+}
+
+.shell-btn:hover {
+    background-color: rgb(248, 238, 220);
+    border-color: rgb(217, 130, 43);
+}
+
+.shell-btn:active {
+    background-color: rgb(214, 198, 170);
+}
+
+.shell-btn-primary {
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+}
+
+.shell-btn-primary:hover {
+    background-color: rgb(232, 148, 56);
+    border-color: rgb(16, 13, 11);
+}
+
+.shell-btn-primary:active {
+    background-color: rgb(192, 112, 32);
+}
+
+.shell-btn-last {
+    margin-bottom: 0;
+}
+
+/* ---------------- Credits Card ---------------- */
+
+.credits-card {
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    background-color: rgb(232, 216, 188);
+    border-top-width: 2px;
+    border-left-width: 5px;
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(217, 130, 43);
+    border-radius: 3px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.credits-heading {
+    color: rgb(156, 86, 18);
+    font-size: 12px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin: 0 0 10px 0;
+}
+
+.credits-line-author {
+    color: rgb(27, 24, 22);
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0 0 6px 0;
+}
+
+.credits-line-faculty {
+    color: rgb(48, 40, 33);
+    font-size: 14px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0 0 6px 0;
+}
+
+.credits-line-course {
+    color: rgb(104, 84, 62);
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+}
+
+/* ---------------- Compact Pause Modal ---------------- */
+
+.pause-backdrop {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(16, 13, 11, 0.78);
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+.pause-modal {
+    width: 440px;
+    background-color: rgb(27, 24, 22);
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-bottom-width: 7px;
+    border-right-width: 7px;
+    border-color: rgb(12, 10, 9);
+    border-radius: 4px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.pause-header {
+    padding: 16px 22px;
+    background-color: rgb(27, 24, 22);
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(217, 130, 43);
+    align-items: center;
+    justify-content: center;
+}
+
+.pause-title {
+    color: rgb(242, 230, 208);
+    font-size: 20px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.pause-body {
+    padding: 22px 32px 24px 32px;
+    background-color: rgb(242, 230, 208);
+    flex-direction: column;
+    align-items: stretch;
+}

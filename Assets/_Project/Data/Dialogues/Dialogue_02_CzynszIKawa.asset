@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_02_CzynszIKawa
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_02
+  milestoneIndex: 1
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "Ale mia\u0142am dzi\u015B m\u0142yn przy ekspresie! Przy okazji,
+    kiedy tankowa\u0142am motocykl w drodze do domu, przypomnia\u0142o mi si\u0119,
+    \u017Ce dzi\u015B 15 stycznia \u2014 u Ciebie te\u017C mija termin czynszu za
+    mieszkanie ($600), prawda? Kliknij przelew w telefonie, zanim wci\u0105gn\u0105
+    Ci\u0119 jutrzejsze premiery!"
+  hasVoiceMessage: 0
+  voiceDurationLabel: 
+  voiceTranscript: 
+  voiceMessageClip: {fileID: 0}
+  attachmentPhoto: {fileID: 0}
+  attachmentCaption: 
+  coldMessageOverride: "Znowu zarwa\u0142e\u015B noc nad raportami i odpisujesz jednym
+    s\u0142owem. Pami\u0119taj chocia\u017C o swoim czynszu ($600). Dobranoc."
+  choices:
+  - replyText: "Dzi\u0119ki za czujno\u015B\u0107! Ju\u017C puszczam przelew za czynsz,
+      a przy najbli\u017Cszym wolnym wieczorze wpadam do Twojej kawiarni na najlepsze
+      espresso w mie\u015Bcie."
+    followUpText: "Trzymam za s\u0142owo! Zostawi\u0119 dla Ciebie \u015Bwie\u017Co
+      palone ziarna z Kolumbii i poka\u017C\u0119 Ci szkic trzeciego rozdzia\u0142u
+      ksi\u0105\u017Cki ;)"
+    relationshipDelta: 4
+    ethicsDelta: 2
+  - replyText: "Spokojnie, to moje mieszkanie i moje rachunki \u2014 nie musisz mnie
+      pilnowa\u0107 jak ksi\u0119gowa."
+    followUpText: "Chcia\u0142am tylko pom\xF3c po dziesi\u0119ciu godzinach na nogach
+      w kawiarni... Dobra, nie wtr\u0105cam si\u0119."
+    relationshipDelta: -6
+    ethicsDelta: -2

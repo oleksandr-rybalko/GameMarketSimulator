@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a447bd721f2c4da9785b6e9b76c79, type: 3}
+  m_Name: Dialogue_04_WyprzedazIMotocykl
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DialogueNodeSO
+  id: dialogue_jessica_04
+  milestoneIndex: 3
+  senderName: Jessica
+  senderAvatar: {fileID: 21300000, guid: ae3ef2120e466134098a732fb8bdf5c6, type: 3}
+  messageText: "Walentynkowe szale\u0144stwo w kawiarni oficjalnie przetrwane! Ledwo
+    czuj\u0119 nadgarstki od spieniania mleka, ale droga powrotna motocyklem przez
+    wieczorne miasto postawi\u0142a mnie na nogi. U Ciebie te\u017C dzi\u015B wielka
+    wyprzeda\u017C sezonowa i termin drugiego czynszu ($600)?"
+  hasVoiceMessage: 0
+  voiceDurationLabel: 
+  voiceTranscript: 
+  voiceMessageClip: {fileID: 0}
+  attachmentPhoto: {fileID: 21300000, guid: 6b0e98f2cad7c5847aabb45d09953c12, type: 3}
+  attachmentCaption: "Pianka pilnuje w domu mojego kasku i sprawdza, czy op\u0142aci\u0142e\u015B
+    dzisiejszy czynsz ($600)!"
+  coldMessageOverride: "Ca\u0142e popo\u0142udnie cisza, zero wiadomo\u015Bci, za
+    to pe\u0142no plotek o Twojej firmie. Op\u0142a\u0107 chocia\u017C czynsz u siebie.
+    Cze\u015B\u0107."
+  choices:
+  - replyText: "Serwery parowa\u0142y jak Tw\xF3j ekspres! Zaraz op\u0142acam czynsz
+      i zabieram Ci\u0119 na zas\u0142u\u017Con\u0105 kaw\u0119 albo wieczorn\u0105
+      rundk\u0119 za miasto."
+    followUpText: "Jeste\u015B najlepszy! Szykuj\u0119 drugi kask przy drzwiach i
+      obiecuj\u0119 da\u0107 Ci przeczyta\u0107 m\xF3j ulubiony rozdzia\u0142 przed
+      snem <3"
+    relationshipDelta: 5
+    ethicsDelta: 2
+  - replyText: "Nie ma szans na spotkanie, wyprzeda\u017C to \u017Cniwa dla wydawcy
+      \u2014 licz\u0119 ka\u017Cdy dolar do rana."
+    followUpText: "Jasne. Zawsze jest kolejny wykres wa\u017Cniejszy ode mnie. Uwa\u017Caj,
+      \u017Ceby\u015B na mecie tego kwarta\u0142u nie zosta\u0142 sam."
+    relationshipDelta: -8
+    ethicsDelta: -2

@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ConfirmModal.uss" />
+
+    <ui:VisualElement name="confirm-modal-backdrop" picking-mode="Ignore" class="fullscreen-root confirm-modal-backdrop hidden">
+        <ui:VisualElement name="confirm-modal-box" picking-mode="Position" class="confirm-modal-box confirm-tone-office">
+
+            <ui:VisualElement class="confirm-modal-header">
+                <ui:Label name="confirm-category-badge" text="POTWIERDZENIE DECYZJI" class="badge confirm-category-badge" />
+                <ui:Label name="confirm-title-label" text="Nazwa działania" class="confirm-title-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="confirm-modal-body">
+                <ui:VisualElement name="confirm-cost-box" class="confirm-cost-box">
+                    <ui:Label text="Koszt:" class="confirm-cost-caption" />
+                    <ui:Label name="confirm-cost-value-label" text="Bezpłatnie" class="confirm-cost-value" />
+                </ui:VisualElement>
+
+                <ui:Label name="confirm-description-label" text="Opis konsekwencji wybranej decyzji." class="confirm-description-label" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="confirm-modal-footer">
+                <ui:Button name="confirm-cancel-button" text="Anuluj" class="confirm-btn confirm-btn-cancel" />
+                <ui:Button name="confirm-accept-button" text="Potwierdź" class="confirm-btn confirm-btn-accept" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

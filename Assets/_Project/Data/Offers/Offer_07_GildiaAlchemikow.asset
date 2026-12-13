@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88459031c39ca6441a2fafcf20e88556, type: 3}
+  m_Name: Offer_07_GildiaAlchemikow
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.GameOfferSO
+  id: offer_gildia_alchemikow
+  title: "Gildia Alchemik\xF3w Online"
+  developerName: "Kocio\u0142ek Works"
+  genre: "RPG / Rzemios\u0142o Co-op"
+  licenseCost: 4400
+  suggestedPrice: 22
+  baseDemand: 590
+  qualityScore: 80
+  isMultiplayer: 1
+  unlockMilestoneIndex: 1
+  pitchDescription: "Sieciowe prowadzenie warsztatu alchemicznego w kooperacji do
+    4 os\xF3b. Wci\u0105gaj\u0105ca p\u0119tla rozgrywki, lecz wymaga stabilnych
+    serwer\xF3w!"
+  coverArt: {fileID: 21300000, guid: 04509c09abe3c934ebc4f528d927bc58, type: 3}

@@ -1,0 +1,103 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/ChapterEnd.uss" />
+
+    <ui:VisualElement name="chapter-end-backdrop" picking-mode="Position" class="fullscreen-root chapter-end-backdrop hidden">
+        <ui:VisualElement name="chapter-end-modal" picking-mode="Position" class="chapter-end-modal">
+
+            <!-- Header Banner (Victory / Defeat + Wynik Wydawcy A/B/C/D) -->
+            <ui:VisualElement name="chapter-end-header" class="chapter-end-header header-victory">
+                <ui:VisualElement class="header-titles-col">
+                    <ui:Label name="chapter-end-chapter-tag" text="ROZDZIAŁ 1 • PODSUMOWANIE SESJI" class="chapter-tag-label" />
+                    <ui:Label name="chapter-end-status-label" text="ZWYCIĘSTWO — ROZDZIAŁ 1 UKOŃCZONY!" class="chapter-status-label" />
+                    <ui:Label name="chapter-end-progress-label" text="Rozdział 1 • Podsumowanie kwartału (Dzień 5 / 5)" class="chapter-progress-label" />
+                    <ui:Label name="chapter-end-score-breakdown" text="Zysk: +40 | Oceny: +20 | Serwery: +15 | Czynsz: +15 | Kary: -0" class="chapter-score-breakdown-label" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="chapter-end-rank-box" class="rank-emblem-box rank-box-a">
+                    <ui:Label text="WYNIK WYDAWCY (A–D)" class="rank-caption-label" />
+                    <ui:Label name="chapter-end-rank-letter" text="A" class="rank-letter-label rank-letter-a" />
+                    <ui:Label name="chapter-end-rank-title" text="Wizjoner Rynku Indie (86 pkt)" class="rank-title-label" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Main Body -->
+            <ui:VisualElement class="chapter-end-body">
+
+                <!-- Concrete Outcome Reason Box -->
+                <ui:VisualElement name="outcome-reason-banner" class="outcome-banner outcome-banner-victory">
+                    <ui:Label name="outcome-headline-label" text="Rozdział 1 ukończony!" class="outcome-headline-label" />
+                    <ui:Label name="outcome-detail-label" text="Wszystkie cele pierwszego kwartału zostały pomyślnie zrealizowane." class="outcome-detail-label" />
+                </ui:VisualElement>
+
+                <!-- 6 Key Metrics Grid (2 rows x 3 columns) -->
+                <ui:VisualElement class="metrics-section">
+                    <ui:Label text="Podsumowanie wskaźników finansowych i osobistych" class="section-heading-label" />
+
+                    <ui:VisualElement class="metrics-row">
+                        <ui:VisualElement class="metric-card metric-card-gap">
+                            <ui:Label text="Budżet firmy" class="metric-label" />
+                            <ui:Label name="metric-company-cash-value" text="$25,000" class="metric-value tone-positive" />
+                            <ui:Label name="metric-company-cash-sub" text="Cel Rozdziału 1: $25,000" class="metric-sublabel" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="metric-card metric-card-gap">
+                            <ui:Label text="Konto osobiste" class="metric-label" />
+                            <ui:Label name="metric-personal-cash-value" text="$2,400" class="metric-value tone-personal" />
+                            <ui:Label name="metric-personal-cash-sub" text="Prywatne saldo wydawcy" class="metric-sublabel" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="metric-card">
+                            <ui:Label text="Rentowne gry w portfolio" class="metric-label" />
+                            <ui:Label name="metric-games-value" text="2 / 2 wymagane" class="metric-value tone-positive" />
+                            <ui:Label name="metric-games-sub" text="Zakupione licencje łącznie: 2" class="metric-sublabel" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="metrics-row metrics-row-last">
+                        <ui:VisualElement class="metric-card metric-card-gap">
+                            <ui:Label text="Status czynszu i rachunków" class="metric-label" />
+                            <ui:Label name="metric-rent-value" text="Opłacony (brak zaległości)" class="metric-value metric-value-compact tone-positive" />
+                            <ui:Label name="metric-rent-sub" text="Rozliczenie mieszkania prywatnego" class="metric-sublabel" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="metric-card metric-card-gap">
+                            <ui:Label text="Reputacja wydawnictwa" class="metric-label" />
+                            <ui:Label name="metric-reputation-value" text="65%" class="metric-value tone-neutral" />
+                            <ui:Label name="metric-reputation-sub" text="Rozpoznawalność na rynku indie" class="metric-sublabel" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="metric-card">
+                            <ui:Label text="Relacje z Jessicą" class="metric-label" />
+                            <ui:Label name="metric-affinity-value" text="80%" class="metric-value tone-positive" />
+                            <ui:Label name="metric-affinity-sub" text="Pełne wsparcie • Dekoracje biurka: 2/5" class="metric-sublabel" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Jessica Epilogue Card -->
+                <ui:VisualElement name="epilogue-card" class="epilogue-card">
+                    <ui:VisualElement name="epilogue-avatar" class="epilogue-avatar" />
+                    <ui:VisualElement class="epilogue-content-col">
+                        <ui:VisualElement class="epilogue-top-row">
+                            <ui:Label name="epilogue-title-label" text="Epilog — Jessica i życie prywatne" class="epilogue-title-label" />
+                            <ui:Label name="epilogue-mood-badge" text="Ciepła relacja (75%)" class="epilogue-mood-badge" />
+                        </ui:VisualElement>
+                        <ui:Label name="epilogue-body-label" text="..." class="epilogue-body-label" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+
+            <!-- Footer with Restart & Main Menu Actions -->
+            <ui:VisualElement class="chapter-end-footer">
+                <ui:Label name="chapter-end-footer-hint" text="Możesz rozpocząć nową grę od Dnia 1 lub wrócić do menu głównego." class="footer-hint-label" />
+                <ui:VisualElement class="footer-buttons-row">
+                    <ui:Button name="chapter-end-menu-button" text="Menu główne" class="chapter-end-menu-button" />
+                    <ui:Button name="restart-chapter-button" text="Zagraj ponownie" class="restart-chapter-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

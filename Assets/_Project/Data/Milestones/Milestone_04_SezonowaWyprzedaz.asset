@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8107c903a30a264c90e47f81f8ec21b, type: 3}
+  m_Name: Milestone_04_SezonowaWyprzedaz
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.MilestoneSO
+  index: 3
+  dateLabel: "Dzie\u0144 4 \u2014 14 Lutego"
+  title: "Sezonowa wyprzeda\u017C"
+  daysSkipped: 17
+  rentDueAmount: 600
+  isSaleEvent: 1
+  description: "Wielka sezonowa wyprzeda\u017C nap\u0119dza ruch graczy! Zadbaj o
+    serwery i pami\u0119taj o czynszu ($600)."

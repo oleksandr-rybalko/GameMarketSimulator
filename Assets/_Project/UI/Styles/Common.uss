@@ -1,0 +1,64 @@
+/* Shared UI Toolkit layout utilities and Hybrid C primitives (1920x1080 reference panel). */
+
+.fullscreen-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    flex-grow: 1;
+}
+
+.hidden {
+    display: none;
+}
+
+.row {
+    flex-direction: row;
+}
+
+.col {
+    flex-direction: column;
+}
+
+.grow {
+    flex-grow: 1;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.badge-multiplayer {
+    background-color: rgb(184, 92, 34);
+    border-width: 1px;
+    border-color: rgb(26, 21, 18);
+    color: rgb(255, 248, 236);
+}
+
+.badge-rating {
+    background-color: rgb(217, 130, 43);
+    border-width: 1px;
+    border-color: rgb(26, 21, 18);
+    color: rgb(30, 25, 22);
+}
+
+.badge-count {
+    min-width: 24px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    background-color: rgb(46, 40, 35);
+    border-width: 1px;
+    border-color: rgb(20, 17, 15);
+    color: rgb(242, 230, 208);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}

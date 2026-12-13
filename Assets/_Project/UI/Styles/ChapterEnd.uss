@@ -1,0 +1,439 @@
+/* Chapter 1 Ending Summary Overlay — Pure Hybrid C Palette (Warm Graphite #1B1816, Sand Paper #F2E6D0, Amber #D9822B, Zero Blue). */
+
+.chapter-end-backdrop {
+    background-color: rgba(16, 13, 11, 0.88);
+    align-items: center;
+    justify-content: center;
+    padding: 24px 48px;
+}
+
+.chapter-end-modal {
+    width: 1180px;
+    max-height: 990px;
+    background-color: rgb(36, 31, 28);
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-bottom-width: 8px;
+    border-right-width: 8px;
+    border-color: rgb(14, 12, 10);
+    border-radius: 4px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.modal-border-victory {
+    border-color: rgb(14, 12, 10);
+}
+
+.modal-border-defeat {
+    border-color: rgb(14, 12, 10);
+}
+
+/* ---------------- Header Banner ---------------- */
+
+.chapter-end-header {
+    padding: 18px 26px;
+    background-color: rgb(27, 24, 22);
+    border-bottom-width: 3px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.header-victory {
+    background-color: rgb(27, 24, 22);
+    border-bottom-color: rgb(217, 130, 43);
+}
+
+.header-defeat {
+    background-color: rgb(34, 22, 20);
+    border-bottom-color: rgb(186, 54, 44);
+}
+
+.header-titles-col {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding-right: 20px;
+}
+
+.chapter-tag-label {
+    color: rgb(217, 152, 68);
+    font-size: 11px;
+    -unity-font-style: bold;
+    letter-spacing: 0.8px;
+    margin: 0 0 4px 0;
+}
+
+.chapter-status-label {
+    color: rgb(242, 230, 208);
+    font-size: 25px;
+    -unity-font-style: bold;
+    margin: 0 0 4px 0;
+    white-space: normal;
+}
+
+.status-text-victory {
+    color: rgb(244, 192, 92);
+}
+
+.status-text-defeat {
+    color: rgb(236, 114, 98);
+}
+
+.chapter-progress-label {
+    color: rgb(214, 198, 176);
+    font-size: 13px;
+    -unity-font-style: bold;
+    margin: 0 0 4px 0;
+}
+
+.chapter-score-breakdown-label {
+    color: rgb(228, 156, 68);
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+/* ---------------- Publisher Rank Emblem (A / B / C / D — Zero Blue) ---------------- */
+
+.rank-emblem-box {
+    min-width: 232px;
+    padding: 10px 18px;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.rank-box-a {
+    background-color: rgb(58, 42, 20);
+    border-color: rgb(228, 162, 62);
+}
+
+.rank-box-b {
+    background-color: rgb(40, 52, 32);
+    border-color: rgb(124, 168, 92);
+}
+
+.rank-box-c {
+    background-color: rgb(54, 44, 34);
+    border-color: rgb(196, 136, 72);
+}
+
+.rank-box-d {
+    background-color: rgb(58, 28, 24);
+    border-color: rgb(196, 68, 56);
+}
+
+.rank-caption-label {
+    color: rgb(232, 216, 192);
+    font-size: 10px;
+    -unity-font-style: bold;
+    letter-spacing: 0.5px;
+    margin: 0 0 2px 0;
+}
+
+.rank-letter-label {
+    color: rgb(242, 230, 208);
+    font-size: 38px;
+    -unity-font-style: bold;
+    margin: 0 0 2px 0;
+    -unity-text-align: middle-center;
+}
+
+.rank-letter-a {
+    color: rgb(246, 192, 82);
+}
+
+.rank-letter-b {
+    color: rgb(156, 206, 120);
+}
+
+.rank-letter-c {
+    color: rgb(226, 170, 108);
+}
+
+.rank-letter-d {
+    color: rgb(236, 116, 102);
+}
+
+.rank-title-label {
+    color: rgb(242, 230, 208);
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0;
+    -unity-text-align: middle-center;
+}
+
+/* ---------------- Body & Outcome Banner ---------------- */
+
+.chapter-end-body {
+    padding: 16px 26px;
+    background-color: rgb(52, 46, 40);
+    flex-direction: column;
+}
+
+.outcome-banner {
+    padding: 13px 18px;
+    background-color: rgb(242, 230, 208);
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 6px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(18, 15, 13);
+    margin-bottom: 14px;
+    flex-direction: column;
+}
+
+.outcome-banner-victory {
+    border-left-color: rgb(58, 128, 56);
+}
+
+.outcome-banner-defeat {
+    border-left-color: rgb(178, 44, 34);
+}
+
+.outcome-headline-label {
+    color: rgb(27, 24, 22);
+    font-size: 18px;
+    -unity-font-style: bold;
+    margin: 0 0 5px 0;
+}
+
+.outcome-detail-label {
+    color: rgb(52, 43, 35);
+    font-size: 13px;
+    -unity-font-style: bold;
+    margin: 0;
+    white-space: normal;
+}
+
+/* ---------------- Metrics Grid (Sand Paper Cards) ---------------- */
+
+.metrics-section {
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.section-heading-label {
+    color: rgb(232, 216, 188);
+    font-size: 12px;
+    -unity-font-style: bold;
+    letter-spacing: 0.4px;
+    margin: 0 0 8px 0;
+}
+
+.metrics-row {
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+.metrics-row-last {
+    margin-bottom: 0;
+}
+
+.metric-card {
+    flex-grow: 1;
+    flex-basis: 0;
+    padding: 11px 14px;
+    background-color: rgb(236, 222, 198);
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(18, 15, 13);
+    border-radius: 3px;
+    flex-direction: column;
+}
+
+.metric-card-gap {
+    margin-right: 12px;
+}
+
+.metric-label {
+    color: rgb(88, 72, 56);
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0 0 4px 0;
+}
+
+.metric-value {
+    color: rgb(27, 24, 22);
+    font-size: 20px;
+    -unity-font-style: bold;
+    margin: 0 0 4px 0;
+}
+
+.metric-value-compact {
+    font-size: 15px;
+    white-space: normal;
+}
+
+.metric-sublabel {
+    color: rgb(96, 80, 64);
+    font-size: 11px;
+    -unity-font-style: bold;
+    margin: 0;
+    white-space: normal;
+}
+
+.tone-positive { color: rgb(28, 118, 42); }
+.tone-negative { color: rgb(176, 38, 30); }
+.tone-warning { color: rgb(168, 88, 14); }
+.tone-personal { color: rgb(156, 82, 18); }
+.tone-neutral { color: rgb(27, 24, 22); }
+
+/* ---------------- Jessica Epilogue Card (Sand Paper & Amber) ---------------- */
+
+.epilogue-card {
+    padding: 13px 18px;
+    background-color: rgb(242, 230, 208);
+    border-top-width: 2px;
+    border-left-width: 5px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(18, 15, 13);
+    border-left-color: rgb(217, 130, 43);
+    border-radius: 3px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.epilogue-avatar {
+    width: 68px;
+    height: 68px;
+    margin-right: 16px;
+    border-radius: 34px;
+    border-width: 2px;
+    border-color: rgb(217, 130, 43);
+    background-color: rgb(42, 35, 30);
+    -unity-background-scale-mode: scale-and-crop;
+    flex-shrink: 0;
+}
+
+.epilogue-content-col {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.epilogue-top-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.epilogue-title-label {
+    color: rgb(27, 24, 22);
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin: 0;
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.epilogue-mood-badge {
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 11px;
+    -unity-font-style: bold;
+    background-color: rgb(217, 130, 43);
+    border-width: 1px;
+    border-color: rgb(18, 15, 13);
+    color: rgb(27, 24, 22);
+    margin-left: 10px;
+    flex-shrink: 0;
+}
+
+.epilogue-body-label {
+    color: rgb(48, 40, 33);
+    font-size: 13px;
+    -unity-font-style: bold;
+    margin: 0;
+    white-space: normal;
+}
+
+/* ---------------- Footer & Tactile Amber Actions ---------------- */
+
+.chapter-end-footer {
+    height: 68px;
+    padding: 0 26px;
+    background-color: rgb(27, 24, 22);
+    border-top-width: 2px;
+    border-top-color: rgb(217, 130, 43);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.footer-hint-label {
+    color: rgb(214, 198, 176);
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin: 0;
+    flex-shrink: 1;
+    padding-right: 16px;
+}
+
+.footer-buttons-row {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.chapter-end-menu-button {
+    height: 44px;
+    padding: 0 20px;
+    margin: 0 12px 0 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(12, 10, 9);
+    background-color: rgb(232, 216, 188);
+    color: rgb(27, 24, 22);
+    font-size: 14px;
+    -unity-font-style: bold;
+    flex-shrink: 0;
+}
+
+.chapter-end-menu-button:hover {
+    background-color: rgb(246, 236, 218);
+    border-color: rgb(217, 130, 43);
+}
+
+.restart-chapter-button {
+    height: 44px;
+    padding: 0 24px;
+    margin: 0;
+    border-radius: 3px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-bottom-width: 5px;
+    border-right-width: 5px;
+    border-color: rgb(12, 10, 9);
+    background-color: rgb(217, 130, 43);
+    color: rgb(27, 24, 22);
+    font-size: 14px;
+    -unity-font-style: bold;
+    flex-shrink: 0;
+}
+
+.restart-chapter-button:hover {
+    background-color: rgb(232, 148, 56);
+}
+
+.restart-chapter-button:active {
+    background-color: rgb(192, 112, 32);
+}

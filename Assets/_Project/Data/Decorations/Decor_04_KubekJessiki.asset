@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b8248f22d6c3ca47836f066a4702053, type: 3}
+  m_Name: Decor_04_KubekJessiki
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.DecorationItemSO
+  id: decor_jessica_mug
+  displayName: Kubek z kawiarni Jessiki
+  description: "Ulubiony kubek z kawiarni Jessiki z odr\u0119cznie narysowanym serduszkiem
+    na opasce \u2014 ciep\u0142y prezent ze wsp\xF3lnego wieczoru."
+  price: 0
+  slotIndex: 3
+  sprite: {fileID: 21300000, guid: 1b58b6071b68ecc4da219631fb19bd34, type: 3}
+  isJessicaSouvenir: 1
+  lockedHintText: "Tajemnicza pami\u0105tka pachn\u0105ca \u015Bwie\u017Co mielonym
+    espresso. Odblokujesz j\u0105 dzi\u0119ki dobrej relacji i wsp\xF3lnie sp\u0119dzanym
+    wieczorom z Jessic\u0105."

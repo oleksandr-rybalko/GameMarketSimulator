@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_02_Analiza_KryptaZaru
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_krypta_zaru
+  category: 1
+  milestoneIndex: -1
+  senderName: "Marek Kowalski \u2014 Analityk Rynku"
+  subject: "Analiza gry: \u201EKrypta \u017Baru\u201D"
+  bodyText: "Solidny motor nap\u0119dowy portfela! \u201EKrypta \u017Baru\u201D (Ku\u017Ania
+    Pikseli) ma wysok\u0105 regrywalno\u015B\u0107 i mocny popyt organiczny:\n\nRekomendacje
+    dla tytu\u0142u:\n\u2022 Segment cenowy: \u015Brednia p\xF3\u0142ka \u2014 dobrze
+    znosi standardow\u0105 wycen\u0119 indie.\n\u2022 Serwery: Singleplayer \u2014
+    brak ryzyka przeci\u0105\u017Ce\u0144 sieci.\n\u2022 Wskaz\xF3wka: \u015Awietny
+    kandydat do \u201EKampanii marketingowej\u201D w trakcie Sezonowej Wyprzeda\u017Cy."
+  relatedOfferId: offer_krypta_zaru

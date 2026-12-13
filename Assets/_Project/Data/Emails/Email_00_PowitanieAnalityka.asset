@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_00_PowitanieAnalityka
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_welcome
+  category: 0
+  milestoneIndex: 0
+  senderName: "Marek Kowalski \u2014 Tw\xF3j Analityk"
+  subject: "Poranny raport Dnia 1: Plan na 1. kwarta\u0142 ($25,000) i otwarcie Rynku"
+  bodyText: "Cze\u015B\u0107 Szefie! Witaj przy sterach naszego wydawnictwa gier
+    indie.\n\nCele zarz\u0105du na koniec Dnia 5:\n\u2022 Bud\u017Cet firmy: minimum
+    $25,000 na koncie wydawnictwa,\n\u2022 Portfolio: minimum 2 rentowne gry z dodatnim
+    bilansem netto,\n\nRekomendacja na poranek Dnia 1:\n\u2022 Na Rynku czekaj\u0105
+    a\u017C 3 \u015Bwie\u017Ce licencje: bezpieczna \u201EKocia Kawiarnia: Pixel
+    Brew\u201D ($2,200), fabularne \u201ESzepty Puszczy\u201D ($2,900) oraz dynamiczna
+    \u201EKrypta \u017Baru\u201D ($3,800). Dysponuj\u0105c $10,000 kapita\u0142u,
+    mo\u017Cesz \u015Bmia\u0142o podpisa\u0107 od razu 2 tytu\u0142y!\n\nUWAGA NA
+    KONKURENCJ\u0118: Wielkie korporacje (m.in. Goliath Interactive) przejmuj\u0105
+    oferty wisz\u0105ce na rynku bez decyzji przez 2 dni z rz\u0119du.\n\n\u2014
+    Marek Kowalski, Dzia\u0142 Analiz"
+  relatedOfferId: 

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 802c6dfac13c7e847a1bbf5c96a7171b, type: 3}
+  m_Name: Email_08_Analiza_GildiaAlchemikow
+  m_EditorClassIdentifier: Assembly-CSharp::GameMarketSim.Data.EmailTemplateSO
+  id: email_template_gildia_alchemikow
+  category: 1
+  milestoneIndex: -1
+  senderName: "Marek Kowalski \u2014 Analityk Rynku"
+  subject: "Analiza gry: \u201EGildia Alchemik\xF3w Online\u201D"
+  bodyText: "Wchodzimy w gry sieciowe! \u201EGildia Alchemik\xF3w Online\u201D (Kocio\u0142ek
+    Works) gromadzi aktywne ekipy co-op:\n\nRekomendacje dla tytu\u0142u:\n\u2022
+    Segment cenowy: \u015Brednia p\xF3\u0142ka \u2014 pilnuj wska\u017Anika reakcji
+    graczy przy suwaku ceny.\n\u2022 Serwery: Multiplayer \u2014 koniecznie ustaw
+    bud\u017Cet serwer\xF3w przed ko\u0144cem zmiany (i zwi\u0119ksz go w dniu wyprzeda\u017Cy).\n\u2022
+    Wskaz\xF3wka: \u201EPatch i optymalizacja\u201D trwale zmniejszy obci\u0105\u017Cenie
+    serwer\xF3w."
+  relatedOfferId: offer_gildia_alchemikow
