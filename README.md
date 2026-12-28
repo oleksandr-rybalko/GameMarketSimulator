@@ -23,7 +23,7 @@ No Unity installation required — grab the latest playable build from the **[Re
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/oleksandr-rybalko/GameMarketSimulator.git](https://github.com/oleksandr-rybalko/GameMarketSimulator.git)
+   git clone https://github.com/oleksandr-rybalko/GameMarketSimulator.git
    ```
 
 2. Open the project folder via **Unity Hub** and launch the main scene in the Unity Editor.
